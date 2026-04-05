@@ -44,6 +44,13 @@ Most useful secret review starts with the workload path, not the final secret va
 credential path, which is much more efficient than treating every app or deployment surface as
 equally important.
 
+## What Should Stand Out First
+
+- explicitly high-priority findings
+- workloads that can mint tokens or expose credential-shaped metadata
+- assets that combine multiple credential signals
+- rows whose summary already explains why they matter
+
 ## If You See..., Go Next To...
 
 - If you see `surface_type=plain-text-secret`, go next to `env-vars` because it shows the exact

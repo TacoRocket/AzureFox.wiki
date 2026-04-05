@@ -45,6 +45,13 @@ The first question is usually not "what secret exists?" but "which vault boundar
 reachable enough to matter first?" `keyvault` helps you rank those boundaries quickly so you do not
 spread attention evenly across low-value and high-value vaults.
 
+## What Should Stand Out First
+
+- public network reachability or weaker visible filtering
+- weaker recovery posture such as missing purge protection
+- older or more interesting authorization posture
+- the vaults whose boundary most changes what an operator should review next
+
 ## If You See..., Go Next To...
 
 - If you see `public_network_access=Enabled` and no private endpoint, go next to `resource-trusts`

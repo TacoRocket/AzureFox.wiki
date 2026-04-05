@@ -44,6 +44,23 @@ In most environments, only a small number of principals can significantly change
 discover which service principal, user, or managed identity could actually take over or reshape the
 environment.
 
+## What Should Stand Out First
+
+- `Owner`, `User Access Administrator`, and similar high-impact roles
+- broader scopes before narrower ones
+- principals with multiple impactful assignments
+- the current identity when it is also privileged
+
+## If You See..., Go Next To...
+
+- If you see `is_current_identity=true` on a privileged row, go next to [Privesc](Privesc)
+  because it shows whether the current foothold already has a direct abuse or escalation path.
+- If you see a privileged service principal or workload identity, go next to
+  [Managed-Identities](Managed-Identities) and [Role-Trusts](Role-Trusts) because one shows where
+  the identity runs and the other shows who can control it.
+- If you see a high-impact role summary that looks surprising, go next to [RBAC](RBAC) because it
+  shows the exact assignment evidence and scope behind the summary row.
+
 ## What To Do Next
 
 - Use [RBAC](RBAC) to inspect the underlying role and scope evidence.

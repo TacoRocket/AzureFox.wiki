@@ -45,6 +45,21 @@ In many environments, the deciding question is not just "who has access?" but "w
 the identity that has access?" `role-trusts` helps you see those indirect control paths before they
 get buried under raw directory detail.
 
+## What Should Stand Out First
+
+- trust edges that point toward already-powerful principals
+- relationships that cross important boundaries such as tenant, app, or workload ownership
+- edges that look more direct or easier to abuse than lower-signal metadata relationships
+- both sides of the trust edge clearly enough to understand the path quickly
+
+## If You See..., Go Next To...
+
+- If you see a `graph-federated-credential` row, go next to [Permissions](Permissions) because it
+  shows whether the target application or service principal already has Azure roles worth caring
+  about.
+- If you see a `graph-owner` edge into a service principal or application, go next to [RBAC](RBAC)
+  because it shows what Azure access that target identity actually has.
+
 ## What To Do Next
 
 - Use [RBAC](RBAC) if you need to pair the trust edge with direct assignment evidence.

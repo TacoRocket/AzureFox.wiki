@@ -44,6 +44,14 @@ Most subscriptions have many storage accounts, but only a few deserve immediate 
 helps you identify the accounts whose exposure, auth posture, and service shape make them the best
 next targets instead of forcing you to page through a flat list.
 
+## What Should Stand Out First
+
+- public-access accounts before quieter internal-only posture
+- public-network-enabled accounts near the top
+- permissive firewall defaults, shared-key access, and weaker TLS posture before stronger defaults
+- service-shape cues such as HNS, SFTP, NFS, and lack of private endpoints when the rest of the
+  exposure story is already concerning
+
 ## If You See..., Go Next To...
 
 - If you see `public_access=true` or `network_default_action=Allow`, go next to `resource-trusts`

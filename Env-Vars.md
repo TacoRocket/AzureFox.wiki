@@ -45,6 +45,13 @@ Setting names, references, and surrounding workload context can show where an ap
 secrets from, what downstream services it depends on, and which workload deserves deeper review
 before you spend time on lower-value apps.
 
+## What Should Stand Out First
+
+- explicit secret and credential signals
+- connection-oriented settings and downstream dependency clues
+- workloads with many high-signal variables
+- enough explanation to show why a workload is interesting without dumping every setting
+
 ## If You See..., Go Next To...
 
 - If you see a plain-text secret-like setting such as `DB_PASSWORD` or `AzureWebJobsStorage`, go

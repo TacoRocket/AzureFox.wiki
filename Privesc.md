@@ -43,6 +43,24 @@ Privilege inventory is useful, but escalation paths usually determine what chang
 `privesc` compresses identity, role, and attachment context into a smaller set of high-signal paths
 so you can spend time validating the path most likely to change what you can do in the tenant.
 
+## What Should Stand Out First
+
+- the path with the highest impact
+- the path closest to the current foothold
+- the path that is easiest to understand and validate
+- whether the current identity or another already-interesting principal is involved
+
+## If You See..., Go Next To...
+
+- If you see `path_type=direct-role-abuse`, go next to [RBAC](RBAC) because it shows the exact
+  role assignment evidence and scope behind that escalation path.
+- If you see `path_type=public-identity-pivot`, go next to [Managed-Identities](Managed-Identities)
+  and `endpoints` because one shows the workload-to-identity path and the other shows the ingress
+  path into that workload.
+- If the path depends on a service principal or application trust edge, go next to
+  [Role-Trusts](Role-Trusts) because it explains who can modify the identity that makes the path
+  possible.
+
 ## What To Do Next
 
 - Validate the underlying evidence in [RBAC](RBAC) or [Managed Identities](Managed-Identities).

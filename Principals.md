@@ -45,6 +45,24 @@ If you do not know whether the tenant is dominated by user accounts, service pri
 identities, or groups, it is easy to waste time on the wrong follow-up. `principals` gives you a
 usable inventory so later privilege and trust analysis starts from the right place.
 
+## What Should Stand Out First
+
+- service principals and managed identities with strong workload relevance
+- unusual or incomplete identity records
+- identity classes labeled clearly enough to guide the next follow-up
+- repeated or central-looking identities that deserve a second look
+
+## If You See..., Go Next To...
+
+- If you see `role_names` already include a high-impact role such as `Owner`, go next to
+  [Permissions](Permissions) because it confirms whether that identity is one of the strongest
+  Azure control paths in the tenant.
+- If you see `attached_to` point at a VM, App Service, or Function App, go next to
+  [Managed-Identities](Managed-Identities) because it shows the workload-to-identity path you can
+  actually follow.
+- If the interesting row is an application-linked or service-principal identity, go next to
+  [Role-Trusts](Role-Trusts) because it explains who can modify it or trust into it.
+
 ## What To Do Next
 
 - Use [Permissions](Permissions) to find the most powerful visible principals.

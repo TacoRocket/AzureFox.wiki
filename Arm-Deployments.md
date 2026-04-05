@@ -44,6 +44,13 @@ If the interesting path is a deployment identity, a repeated change wave, or inf
 that can reintroduce risky state, then the deployment path matters as much as the resource itself.
 `arm-deployments` helps you connect current posture back to the change activity that created it.
 
+## What Should Stand Out First
+
+- failed or otherwise unusual deployments
+- linked templates, linked parameters, or richer outputs
+- scope and outcome context that explain why a deployment matters
+- repeated or broad-scope deployments that likely shaped a large part of the estate
+
 ## If You See..., Go Next To...
 
 - If you see a failed deployment with `providers=['Microsoft.Web']`, go next to `app-services` or

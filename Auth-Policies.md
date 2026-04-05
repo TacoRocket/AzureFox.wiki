@@ -44,6 +44,22 @@ An environment with loose guest controls, broad app creation, or permissive cons
 small identity foothold into a much larger problem. `auth-policies` helps you interpret the rest of
 the identity surface in the right policy context.
 
+## What Should Stand Out First
+
+- broad guest and external access posture
+- permissive app-registration and consent settings
+- findings explained in plain language instead of raw policy names
+- the settings that most change outside access or tenant growth
+
+## If You See..., Go Next To...
+
+- If you see findings like `Guest invitations are broadly allowed`, go next to
+  [Role-Trusts](Role-Trusts) because outside access becomes more important when tenant policy is
+  already permissive.
+- If you see findings like `Users can register applications`, go next to
+  [Role-Trusts](Role-Trusts) because it helps explain which application trust edges would matter
+  most if that app-creation surface were abused.
+
 ## What To Do Next
 
 - Use [Role Trusts](Role-Trusts) if permissive posture makes ownership or federation more

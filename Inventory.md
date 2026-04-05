@@ -44,6 +44,13 @@ If the environment is heavy in storage, app platforms, networking, or identity-b
 that changes which AzureFox commands are likely to pay off first. `inventory` gives you that shape
 up front so you do not waste time opening the wrong corner of the subscription first.
 
+## What Should Stand Out First
+
+- total resource and resource-group counts
+- the most common resource types and service families
+- density patterns that make the next command choice obvious
+- enough summary to route the investigation without turning this into a per-resource report
+
 ## If You See..., Go Next To...
 
 - If `top_resource_types` is heavy on `Microsoft.Storage/storageAccounts`, go next to `storage`

@@ -48,6 +48,20 @@ If you are in the wrong tenant, the wrong subscription, or the wrong credential 
 later table can still be accurate while leading you to the wrong conclusion. `whoami` gives you a
 fast truth check so you do not build the rest of the investigation on the wrong session.
 
+## What Should Stand Out First
+
+- the current principal, tenant, and subscription
+- how broad the active scope appears to be
+- the token source or session context when AzureFox can read it
+- any mismatch between expected and active context
+
+## If You See..., Go Next To...
+
+- If you see `principal_type=ServicePrincipal`, go next to [Permissions](Permissions) because it
+  shows whether this session already carries high-impact Azure roles.
+- If you see `scope_type=subscription`, go next to [Inventory](Inventory) because it shows which
+  service families dominate that scope before you choose a deeper lane.
+
 ## What To Do Next
 
 - If the context is wrong, fix the session first and rerun `whoami`.

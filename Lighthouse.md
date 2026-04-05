@@ -44,6 +44,21 @@ A subscription may look locally understandable while still being materially cont
 from another tenant. `lighthouse` makes that delegated-management story visible early enough that
 you do not misread the real administrative picture.
 
+## What Should Stand Out First
+
+- subscription-scope delegations before resource-group-scope delegations
+- strong delegated roles near the top
+- standing access before lighter or eligible-only posture
+- unusual or failed state cues that deserve validation
+
+## If You See..., Go Next To...
+
+- If you see subscription-scope delegation with `has_owner_role=true` or
+  `has_user_access_administrator=true`, go next to [Permissions](Permissions) because it helps you
+  compare that delegated management path against the strongest local Azure control paths.
+- If you see a narrower resource-group delegation that still looks important, go next to [RBAC](RBAC)
+  because it helps separate the delegated scope from the local tenant's direct assignment evidence.
+
 ## What To Do Next
 
 - Treat broad strong delegations as priority review items.

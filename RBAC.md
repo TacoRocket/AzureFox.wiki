@@ -46,6 +46,23 @@ evidence.
 black box. It keeps privilege review defensible and helps separate real control from noisy
 low-impact access.
 
+## What Should Stand Out First
+
+- high-impact roles before low-impact roles
+- broader scopes before narrow ones
+- assignments tied to the current identity or another already-interesting principal
+- enough assignment detail to defend why a row matters
+
+## If You See..., Go Next To...
+
+- If you see `role_name=Owner` or `role_name=User Access Administrator` at subscription scope, go
+  next to [Permissions](Permissions) because it collapses the raw assignments into the small set of
+  principals that matter first.
+- If a high-impact assignment belongs to a service principal or workload identity, go next to
+  [Role-Trusts](Role-Trusts) because it explains who can modify that identity or trust into it.
+- If the powerful assignment belongs to the current identity, go next to [Privesc](Privesc)
+  because it shows whether that access already creates a direct abuse or escalation path.
+
 ## What To Do Next
 
 - Use [Permissions](Permissions) if you need a shorter prioritized list of the most important

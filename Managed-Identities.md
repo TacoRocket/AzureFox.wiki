@@ -45,6 +45,24 @@ If a workload can act as an Azure principal, compromise of that workload may be 
 into Azure access. `managed-identities` makes that workload-to-identity relationship obvious so you
 can focus on the paths that matter operationally.
 
+## What Should Stand Out First
+
+- the managed identities tied to the most interesting workloads
+- reuse patterns that suggest the same identity matters in multiple places
+- visible privilege cues when available
+- workload-linked identities that would matter most if the workload were compromised
+
+## If You See..., Go Next To...
+
+- If you see a managed identity attached to a public or otherwise exposed workload, go next to
+  [Permissions](Permissions) because it confirms whether compromising that workload changes Azure
+  control.
+- If you see a managed identity attached to an App Service or Function App, go next to
+  [Env-Vars](Env-Vars) because it shows whether that same workload also exposes secret-bearing
+  configuration.
+- If you see a managed identity attached to a VM or VMSS, go next to `vms` or `vmss` because those
+  commands show the host or fleet context behind the token path.
+
 ## What To Do Next
 
 - Use [Permissions](Permissions) to see whether the managed identity is also highly privileged.
