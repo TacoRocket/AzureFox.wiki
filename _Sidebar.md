@@ -95,7 +95,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary>Investigations</summary>
 
 - [Post-Exposure Azure Triage](Post-Exposure-Azure-Triage)
