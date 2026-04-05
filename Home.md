@@ -14,9 +14,21 @@ decisions.
 - [Running Against The Proof Lab](Running-Against-The-Proof-Lab)
 - [Understanding Output](Understanding-Output)
 - [Command Guides](Command-Guides)
-- [Inventory](Inventory)
-- [Keyvault](Keyvault)
-- [Tokens-Credentials](Tokens-Credentials)
+
+## Command Guide Coverage
+
+Current command-guide coverage in the wiki:
+
+- Core: [Inventory](Inventory)
+- Identity: [Whoami](Whoami), [Principals](Principals), [Permissions](Permissions), [RBAC](RBAC),
+  [Privesc](Privesc), [Role-Trusts](Role-Trusts), [Lighthouse](Lighthouse),
+  [Auth-Policies](Auth-Policies), [Managed-Identities](Managed-Identities)
+- Config: [Arm-Deployments](Arm-Deployments), [Env-Vars](Env-Vars)
+- Secrets: [Keyvault](Keyvault), [Tokens-Credentials](Tokens-Credentials)
+- Storage: [Storage](Storage)
+
+If you are new to AzureFox, start with [Command Guides](Command-Guides), then follow the reading
+order from `inventory` into identity, config, secrets, and storage as the environment dictates.
 
 ## Common First Runs
 
@@ -32,6 +44,12 @@ Run a quick identity sanity check:
 azurefox --outdir ./azurefox-demo whoami --output table
 ```
 
+Run a fast environment-shape check:
+
+```bash
+azurefox --outdir ./azurefox-demo inventory --output table
+```
+
 Run a broader grouped sweep:
 
 ```bash
@@ -42,6 +60,16 @@ Run one section when you want a narrower grouped pass:
 
 ```bash
 azurefox --outdir ./azurefox-demo all-checks --section identity --output table
+```
+
+Run targeted follow-up when configuration, secrets, or data paths matter most:
+
+```bash
+azurefox --outdir ./azurefox-demo arm-deployments --output table
+azurefox --outdir ./azurefox-demo env-vars --output table
+azurefox --outdir ./azurefox-demo keyvault --output table
+azurefox --outdir ./azurefox-demo tokens-credentials --output table
+azurefox --outdir ./azurefox-demo storage --output table
 ```
 
 The examples use portable relative paths so they read cleanly on macOS, Linux, and Windows.
