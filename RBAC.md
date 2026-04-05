@@ -1,0 +1,62 @@
+# `rbac`
+
+`rbac` is the evidence view behind Azure role-based access control.
+
+Use it when you need to see which principals are assigned to which roles at which scopes, without
+skipping straight to summary conclusions.
+
+## What This Command Answers
+
+- Which Azure role assignments are visible in the current scope?
+- Which principal has which role?
+- How broad is each assignment?
+- What assignment evidence explains why a principal looks powerful?
+
+## Run It
+
+```bash
+azurefox --outdir ./azurefox-demo rbac --output table
+```
+
+For deeper review or correlation:
+
+```bash
+azurefox --outdir ./azurefox-demo rbac --output json
+```
+
+## When To Use It
+
+- after [Permissions](Permissions) identifies a principal worth verifying
+- when you need exact role and scope evidence
+- when you want to confirm whether access is broad, narrow, repeated, or potentially inherited
+
+## What To Look For
+
+- high-impact roles such as `Owner` or `User Access Administrator`
+- broad scopes such as subscription-level assignments
+- repeated assignments affecting the same principal
+- role and scope combinations that explain why a principal is operationally important
+
+## Why It Matters
+
+Higher-level commands are most useful when you can still trace them back to concrete assignment
+evidence.
+
+`rbac` is where you verify the actual role and scope story instead of treating summary output as a
+black box. It keeps privilege review defensible and helps separate real control from noisy
+low-impact access.
+
+## What To Do Next
+
+- Use [Permissions](Permissions) if you need a shorter prioritized list of the most important
+  principals.
+- Use [Privesc](Privesc) if the assignment pattern suggests a likely escalation path.
+- Use [Role Trusts](Role-Trusts) if the interesting path is indirect control rather than direct
+  RBAC.
+
+## Boundary
+
+`rbac` should expose assignment evidence clearly.
+
+It is not the final judgment layer for effective permissions, indirect trust, or escalation-path
+analysis.

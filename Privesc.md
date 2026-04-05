@@ -1,0 +1,57 @@
+# `privesc`
+
+`privesc` is the escalation-path command for AzureFox.
+
+Use it when the question is no longer "who has access?" but "which visible path could turn this
+foothold into more control?"
+
+## What This Command Answers
+
+- Which visible paths could broaden access quickly?
+- Which path is most likely to matter first?
+- Which path is closest to the current foothold or another already-interesting principal?
+
+## Run It
+
+```bash
+azurefox --outdir ./azurefox-demo privesc --output table
+```
+
+For saved structured output:
+
+```bash
+azurefox --outdir ./azurefox-demo privesc --output json
+```
+
+## When To Use It
+
+- after [Permissions](Permissions) shows strong principals
+- when you want likely escalation stories instead of raw identity evidence
+- when you need to prioritize the most actionable control-expansion paths first
+
+## What To Look For
+
+- paths involving the current identity
+- role-assignment or delegation rights that could expand control
+- workload-linked identities that could become a cleaner pivot than a user account
+- concise reasoning that explains why a path matters immediately
+
+## Why It Matters
+
+Privilege inventory is useful, but escalation paths usually determine what changes next.
+
+`privesc` compresses identity, role, and attachment context into a smaller set of high-signal paths
+so you can spend time validating the path most likely to change what you can do in the tenant.
+
+## What To Do Next
+
+- Validate the underlying evidence in [RBAC](RBAC) or [Managed Identities](Managed-Identities).
+- Use [Role Trusts](Role-Trusts) if the path appears to depend on indirect control.
+- If the current identity is involved, treat that path as a priority before broader inventory work.
+
+## Boundary
+
+`privesc` should surface credible escalation paths backed by readable evidence.
+
+It is not an exploit framework, a proof engine, or a claim that every imaginable attack chain is
+present.

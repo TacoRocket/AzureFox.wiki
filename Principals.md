@@ -1,0 +1,61 @@
+# `principals`
+
+`principals` is the identity inventory command for AzureFox.
+
+Use it when you need to understand which users, groups, service principals, and managed identities
+are visible in the current tenant context before you decide which identity path deserves deeper
+review.
+
+## What This Command Answers
+
+- Which identities are visible here?
+- What kinds of principals dominate this environment?
+- Which identities look unusual, central, or worth investigating first?
+
+## Run It
+
+```bash
+azurefox --outdir ./azurefox-demo principals --output table
+```
+
+For saved structured output:
+
+```bash
+azurefox --outdir ./azurefox-demo principals --output json
+```
+
+## When To Use It
+
+- after [Whoami](Whoami) confirms your session is correct
+- when you need a first pass over the visible identity landscape
+- before deciding whether to focus on privilege, trust, or workload-linked identity review
+
+## What To Look For
+
+- service principals and managed identities with obvious workload relevance
+- identity types that appear repeatedly across the visible environment
+- unusual naming patterns, incomplete records, or identities that look more central than the rest
+- identity classes that tell you which follow-on command is likely to matter most
+
+## Why It Matters
+
+Identity review starts with understanding what is actually present.
+
+If you do not know whether the tenant is dominated by user accounts, service principals, managed
+identities, or groups, it is easy to waste time on the wrong follow-up. `principals` gives you a
+usable inventory so later privilege and trust analysis starts from the right place.
+
+## What To Do Next
+
+- Use [Permissions](Permissions) to find the most powerful visible principals.
+- Use [Role Trusts](Role-Trusts) when ownership or federation matters more than direct role
+  assignment.
+- Use [Managed Identities](Managed-Identities) when workload-linked identities are likely to be the
+  real pivot path.
+
+## Boundary
+
+`principals` is an inventory and first-pass triage command.
+
+It should make the identity landscape understandable. It is not a full Entra graph explorer or a
+complete privilege model.

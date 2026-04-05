@@ -13,6 +13,7 @@ decisions.
 - [Platform Notes](Platform-Notes)
 - [Running Against The Proof Lab](Running-Against-The-Proof-Lab)
 - [Understanding Output](Understanding-Output)
+- [Command Guides](Command-Guides)
 
 ## Common First Runs
 
@@ -53,6 +54,6 @@ If you want the short version of platform differences before going deeper, start
 
 ## Planned Wiki Areas
 
-- Command Guides
+- [Command Guides](Command-Guides)
 - Common Investigation Paths
 - FAQ / Known Limits
