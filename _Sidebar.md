@@ -98,7 +98,7 @@
 <details>
 <summary>Investigations</summary>
 
-- Common Investigation Paths (coming soon)
+- [Post-Exposure Azure Triage](Post-Exposure-Azure-Triage)
 - FAQ / Known Limits (coming soon)
 
 </details>

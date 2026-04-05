@@ -111,8 +111,13 @@ If you want the short version of platform differences before going deeper, start
 - Repo docs: API mappings, output contracts, release process, roadmap
 - CLI help: command-specific usage via `azurefox <command> --help`
 
+## Investigation Workflows
+
+- [Post-Exposure Azure Triage](Post-Exposure-Azure-Triage): a practical order for moving from
+  scope confirmation into secrets, privilege, trust, and reachable workloads after a suspected
+  exposure event
+
 ## Planned Wiki Areas
 
 - [Command Guides](Command-Guides)
-- Common Investigation Paths
 - FAQ / Known Limits
