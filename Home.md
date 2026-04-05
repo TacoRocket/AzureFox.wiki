@@ -30,10 +30,12 @@ Current command-guide coverage in the wiki:
   [Databases](Databases), [Resource-Trusts](Resource-Trusts)
 - Network: [DNS](DNS), [Endpoints](Endpoints), [Network-Effective](Network-Effective),
   [Network-Ports](Network-Ports), [Nics](Nics)
+- Compute: [Workloads](Workloads), [App-Services](App-Services), [Functions](Functions),
+  [AKS](AKS), [VMs](VMs), [VMSS](VMSS), [Snapshots-Disks](Snapshots-Disks)
 
 If you are new to AzureFox, start with [Command Guides](Command-Guides), then follow the reading
-order from `inventory` into identity, config, secrets, storage, resource, and network as the
-environment dictates.
+order from `inventory` into identity, config, secrets, storage, resource, network, and compute as
+the environment dictates.
 
 ## Common First Runs
 
@@ -85,6 +87,17 @@ azurefox --outdir ./azurefox-demo automation --output table
 AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output table
 azurefox --outdir ./azurefox-demo endpoints --output table
 azurefox --outdir ./azurefox-demo network-effective --output table
+```
+
+Run compute follow-up when the important question is which workload, cluster, host, or offline disk
+path matters first:
+
+```bash
+azurefox --outdir ./azurefox-demo workloads --output table
+azurefox --outdir ./azurefox-demo app-services --output table
+azurefox --outdir ./azurefox-demo functions --output table
+azurefox --outdir ./azurefox-demo aks --output table
+azurefox --outdir ./azurefox-demo vms --output table
 ```
 
 The examples use portable relative paths so they read cleanly on macOS, Linux, and Windows.

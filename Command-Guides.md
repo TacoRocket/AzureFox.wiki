@@ -10,9 +10,9 @@ They are written to answer four practical questions quickly:
 - what to do next if the command finds something important
 
 The current command-guide pass covers `core`, `identity`, `config`, `secrets`, `storage`,
-`resource`, and `network` because those sections usually establish orientation, privilege context,
-configuration shape, trust boundaries, ingress posture, and the first high-value data and secret
-paths earliest.
+`resource`, `network`, and `compute` because those sections usually establish orientation,
+privilege context, configuration shape, trust boundaries, ingress posture, workload consequence,
+and the first high-value data and secret paths earliest.
 
 ## Core Command Guides
 
@@ -61,11 +61,20 @@ paths earliest.
 - [network-ports](Network-Ports)
 - [nics](Nics)
 
+## Compute Command Guides
+
+- [workloads](Workloads)
+- [app-services](App-Services)
+- [functions](Functions)
+- [aks](AKS)
+- [vms](VMs)
+- [vmss](VMSS)
+- [snapshots-disks](Snapshots-Disks)
+
 ## Planned Buckets
 
 These category buckets are reserved now so the wiki can scale without constant sidebar reshuffling:
 
-- `compute`: `workloads`, `app-services`, `functions`, `aks`, `vms`, `vmss`, `snapshots-disks`
 - orchestration: `all-checks`
 
 ## Recommended Reading Order
@@ -106,6 +115,12 @@ Then pivot based on what you learn:
   reachable
 - use [Network-Effective](Network-Effective) when you need the combined network picture instead of
   any one endpoint or rule table
+- use [Workloads](Workloads) when you want the fastest joined workload view across exposure and
+  identity
+- use [App-Services](App-Services), [Functions](Functions), [AKS](AKS), [VMs](VMs), or
+  [VMSS](VMSS) when one compute family now matters more than the cross-service overview
+- use [Snapshots-Disks](Snapshots-Disks) when the more useful follow-up path may be an offline
+  disk or snapshot behind the live workload
 
 ## Practical Pattern
 
@@ -143,6 +158,16 @@ azurefox --outdir ./azurefox-demo endpoints --output table
 azurefox --outdir ./azurefox-demo network-effective --output table
 ```
 
+For compute follow-up:
+
+```bash
+azurefox --outdir ./azurefox-demo workloads --output table
+azurefox --outdir ./azurefox-demo app-services --output table
+azurefox --outdir ./azurefox-demo functions --output table
+azurefox --outdir ./azurefox-demo aks --output table
+azurefox --outdir ./azurefox-demo vms --output table
+```
+
 If you want broader grouped runs instead of individual commands:
 
 ```bash
@@ -152,6 +177,7 @@ azurefox --outdir ./azurefox-demo all-checks --section config --output table
 azurefox --outdir ./azurefox-demo all-checks --section secrets --output table
 azurefox --outdir ./azurefox-demo all-checks --section resource --output table
 azurefox --outdir ./azurefox-demo all-checks --section network --output table
+azurefox --outdir ./azurefox-demo all-checks --section compute --output table
 azurefox --outdir ./azurefox-demo all-checks --section storage --output table
 ```
 

@@ -78,13 +78,13 @@
 <details>
 <summary>Compute</summary>
 
-- `workloads` (coming soon)
-- `app-services` (coming soon)
-- `functions` (coming soon)
-- `aks` (coming soon)
-- `vms` (coming soon)
-- `vmss` (coming soon)
-- `snapshots-disks` (coming soon)
+- [workloads](Workloads)
+- [app-services](App-Services)
+- [functions](Functions)
+- [aks](AKS)
+- [vms](VMs)
+- [vmss](VMSS)
+- [snapshots-disks](Snapshots-Disks)
 
 </details>
 
