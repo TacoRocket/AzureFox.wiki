@@ -113,7 +113,7 @@ If you want the short version of platform differences before going deeper, start
 
 ## Investigation Workflows
 
-- [Post-Exposure Azure Triage](Post-Exposure-Azure-Triage): a practical order for moving from
+- [Axios - Post Exposure Azure Triage](Axios-Post-Exposure-Azure-Triage): a practical order for moving from
   scope confirmation into secrets, privilege, trust, and reachable workloads after a suspected
   exposure event
 

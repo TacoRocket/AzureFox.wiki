@@ -98,7 +98,7 @@
 <details open>
 <summary>Investigations</summary>
 
-- [Post-Exposure Azure Triage](Post-Exposure-Azure-Triage)
+- [Axios - Post Exposure Azure Triage](Axios-Post-Exposure-Azure-Triage)
 - FAQ / Known Limits (coming soon)
 
 </details>
