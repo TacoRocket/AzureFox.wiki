@@ -14,6 +14,9 @@ decisions.
 - [Running Against The Proof Lab](Running-Against-The-Proof-Lab)
 - [Understanding Output](Understanding-Output)
 - [Command Guides](Command-Guides)
+- [Inventory](Inventory)
+- [Keyvault](Keyvault)
+- [Tokens-Credentials](Tokens-Credentials)
 
 ## Common First Runs
 
