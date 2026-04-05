@@ -30,6 +30,14 @@
 </details>
 
 <details open>
+<summary>Config</summary>
+
+- [arm-deployments](Arm-Deployments)
+- [env-vars](Env-Vars)
+
+</details>
+
+<details open>
 <summary>Secrets</summary>
 
 - [keyvault](Keyvault)
@@ -37,5 +45,67 @@
 
 </details>
 
+<details open>
+<summary>Storage</summary>
+
+- [storage](Storage)
+
+</details>
+
+<details>
+<summary>Resource</summary>
+
+- `acr` (coming soon)
+- `api-mgmt` (coming soon)
+- `databases` (coming soon)
+- `resource-trusts` (coming soon)
+
+</details>
+
+<details>
+<summary>Network</summary>
+
+- `nics` (coming soon)
+- `dns` (coming soon)
+- `endpoints` (coming soon)
+- `network-effective` (coming soon)
+- `network-ports` (coming soon)
+
+</details>
+
+<details>
+<summary>Compute</summary>
+
+- `workloads` (coming soon)
+- `app-services` (coming soon)
+- `functions` (coming soon)
+- `aks` (coming soon)
+- `vms` (coming soon)
+- `vmss` (coming soon)
+- `snapshots-disks` (coming soon)
+
+</details>
+
+<details>
+<summary>Orchestration</summary>
+
+- `all-checks` (coming soon)
+
+</details>
+
+<details>
+<summary>Investigations</summary>
+
 - Common Investigation Paths (coming soon)
 - FAQ / Known Limits (coming soon)
+
+</details>
+
+<details>
+<summary>Reference</summary>
+
+- [Platform Notes](Platform-Notes)
+- [Understanding Output](Understanding-Output)
+- [Running Against The Proof Lab](Running-Against-The-Proof-Lab)
+
+</details>
