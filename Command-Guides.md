@@ -9,9 +9,10 @@ They are written to answer four practical questions quickly:
 - what to look for in the output
 - what to do next if the command finds something important
 
-The current command-guide pass covers `core`, `identity`, `config`, `secrets`, and `storage`
-because those sections usually establish orientation, privilege context, configuration shape, and
-the first high-value data and secret paths earliest.
+The current command-guide pass covers `core`, `identity`, `config`, `secrets`, `storage`,
+`resource`, and `network` because those sections usually establish orientation, privilege context,
+configuration shape, trust boundaries, ingress posture, and the first high-value data and secret
+paths earliest.
 
 ## Core Command Guides
 
@@ -43,12 +44,27 @@ the first high-value data and secret paths earliest.
 
 - [storage](Storage)
 
+## Resource Command Guides
+
+- [automation](Automation)
+- [devops](Devops)
+- [acr](ACR)
+- [api-mgmt](API-Mgmt)
+- [databases](Databases)
+- [resource-trusts](Resource-Trusts)
+
+## Network Command Guides
+
+- [dns](DNS)
+- [endpoints](Endpoints)
+- [network-effective](Network-Effective)
+- [network-ports](Network-Ports)
+- [nics](Nics)
+
 ## Planned Buckets
 
 These category buckets are reserved now so the wiki can scale without constant sidebar reshuffling:
 
-- `resource`: `acr`, `api-mgmt`, `databases`, `resource-trusts`
-- `network`: `nics`, `dns`, `endpoints`, `network-effective`, `network-ports`
 - `compute`: `workloads`, `app-services`, `functions`, `aks`, `vms`, `vmss`, `snapshots-disks`
 - orchestration: `all-checks`
 
@@ -82,6 +98,14 @@ Then pivot based on what you learn:
   credential-bearing workloads
 - use [Storage](Storage) when exposed or weakly protected data stores may matter more than workload
   posture
+- use [Automation](Automation) or [Devops](Devops) when the interesting path is already a named
+  execution or deployment surface rather than a single workload
+- use [API-Mgmt](API-Mgmt), [Databases](Databases), or [ACR](ACR) when service-level trust or
+  software-supply posture matters more than generic inventory
+- use [Endpoints](Endpoints) when you need the fastest ingress-first view of what looks externally
+  reachable
+- use [Network-Effective](Network-Effective) when you need the combined network picture instead of
+  any one endpoint or rule table
 
 ## Practical Pattern
 
@@ -110,6 +134,15 @@ azurefox --outdir ./azurefox-demo env-vars --output table
 azurefox --outdir ./azurefox-demo storage --output table
 ```
 
+For resource and network follow-up:
+
+```bash
+azurefox --outdir ./azurefox-demo automation --output table
+AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output table
+azurefox --outdir ./azurefox-demo endpoints --output table
+azurefox --outdir ./azurefox-demo network-effective --output table
+```
+
 If you want broader grouped runs instead of individual commands:
 
 ```bash
@@ -117,6 +150,8 @@ azurefox --outdir ./azurefox-demo all-checks --section core --output table
 azurefox --outdir ./azurefox-demo all-checks --section identity --output table
 azurefox --outdir ./azurefox-demo all-checks --section config --output table
 azurefox --outdir ./azurefox-demo all-checks --section secrets --output table
+azurefox --outdir ./azurefox-demo all-checks --section resource --output table
+azurefox --outdir ./azurefox-demo all-checks --section network --output table
 azurefox --outdir ./azurefox-demo all-checks --section storage --output table
 ```
 

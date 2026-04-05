@@ -52,24 +52,26 @@
 
 </details>
 
-<details>
+<details open>
 <summary>Resource</summary>
 
-- `acr` (coming soon)
-- `api-mgmt` (coming soon)
-- `databases` (coming soon)
-- `resource-trusts` (coming soon)
+- [automation](Automation)
+- [devops](Devops)
+- [acr](ACR)
+- [api-mgmt](API-Mgmt)
+- [databases](Databases)
+- [resource-trusts](Resource-Trusts)
 
 </details>
 
-<details>
+<details open>
 <summary>Network</summary>
 
-- `nics` (coming soon)
-- `dns` (coming soon)
-- `endpoints` (coming soon)
-- `network-effective` (coming soon)
-- `network-ports` (coming soon)
+- [nics](Nics)
+- [dns](DNS)
+- [endpoints](Endpoints)
+- [network-effective](Network-Effective)
+- [network-ports](Network-Ports)
 
 </details>
 

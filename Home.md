@@ -26,9 +26,14 @@ Current command-guide coverage in the wiki:
 - Config: [Arm-Deployments](Arm-Deployments), [Env-Vars](Env-Vars)
 - Secrets: [Keyvault](Keyvault), [Tokens-Credentials](Tokens-Credentials)
 - Storage: [Storage](Storage)
+- Resource: [Automation](Automation), [Devops](Devops), [ACR](ACR), [API-Mgmt](API-Mgmt),
+  [Databases](Databases), [Resource-Trusts](Resource-Trusts)
+- Network: [DNS](DNS), [Endpoints](Endpoints), [Network-Effective](Network-Effective),
+  [Network-Ports](Network-Ports), [Nics](Nics)
 
 If you are new to AzureFox, start with [Command Guides](Command-Guides), then follow the reading
-order from `inventory` into identity, config, secrets, and storage as the environment dictates.
+order from `inventory` into identity, config, secrets, storage, resource, and network as the
+environment dictates.
 
 ## Common First Runs
 
@@ -70,6 +75,16 @@ azurefox --outdir ./azurefox-demo env-vars --output table
 azurefox --outdir ./azurefox-demo keyvault --output table
 azurefox --outdir ./azurefox-demo tokens-credentials --output table
 azurefox --outdir ./azurefox-demo storage --output table
+```
+
+Run resource and network follow-up when the interesting path is a named deployment surface, service
+boundary, or ingress path:
+
+```bash
+azurefox --outdir ./azurefox-demo automation --output table
+AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output table
+azurefox --outdir ./azurefox-demo endpoints --output table
+azurefox --outdir ./azurefox-demo network-effective --output table
 ```
 
 The examples use portable relative paths so they read cleanly on macOS, Linux, and Windows.
