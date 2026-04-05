@@ -154,7 +154,7 @@ These pages help when the blast radius depends more on execution hubs, supply pa
 boundaries, public-versus-private trust posture, or central data platforms than on one workload
 alone.
 
-## Why This Workflow Fits The `axios` Package Compromise
+## Incident Response Relevance
 
 Public reporting on March 31, 2026 described a compromise of the widely used `axios` npm package
 after a maintainer account was hijacked and malicious versions were published briefly to npm. The
