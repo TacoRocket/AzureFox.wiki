@@ -185,24 +185,3 @@ The live post this page is based on tracks the `axios` npm compromise reported o
   account and bypassed the project's normal GitHub Actions release path.
 - Wiz reported that `axios` is prevalent across cloud and code environments, which makes short
   exposure windows operationally significant.
-
-## Short Version
-
-If you need the one-line mental model:
-
-Start with identity and inventory, pivot to secrets and pipeline exposure, then trace privilege,
-trust, and reachable workloads.
-
-## Practical Notes
-
-- Keep one `--outdir` per investigation so the artifacts stay coherent.
-- Use section runs first, then pivot into individual commands when one service family stands out.
-- Treat [Whoami](Whoami) as mandatory. Most bad triage starts with assuming the wrong scope.
-- If Azure DevOps matters, remember that [Devops](Devops) needs an explicit organization target.
-
-## Where To Go Next
-
-- Use [Command Guides](Command-Guides) when one phase surfaces a command you need to interpret more
-  deeply.
-- Use [Understanding Output](Understanding-Output) if you want a quick refresher on where artifacts
-  land and how AzureFox organizes them.
