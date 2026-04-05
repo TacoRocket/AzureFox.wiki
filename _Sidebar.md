@@ -75,7 +75,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary>Compute</summary>
 
 - [workloads](Workloads)
