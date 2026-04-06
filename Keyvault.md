@@ -14,13 +14,13 @@ posture, and access-model clues instead of treating every vault as equally impor
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo keyvault --output table
+azurefox keyvault --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo keyvault --output json
+azurefox keyvault --output json
 ```
 
 ## When To Use It

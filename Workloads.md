@@ -14,13 +14,13 @@ Use it when you want to reason in workload units instead of isolated Azure servi
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo workloads --output table
+azurefox workloads --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo workloads --output json
+azurefox workloads --output json
 ```
 
 ## When To Use It

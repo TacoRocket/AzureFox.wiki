@@ -16,13 +16,13 @@ downstream automation first.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo acr --output table
+azurefox acr --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo acr --output json
+azurefox acr --output json
 ```
 
 ## When To Use It

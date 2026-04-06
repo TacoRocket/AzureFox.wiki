@@ -14,13 +14,13 @@ most likely to hold accessible data first.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo storage --output table
+azurefox storage --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox --outdir ./azurefox-demo storage --output json
+azurefox storage --output json
 ```
 
 ## When To Use It

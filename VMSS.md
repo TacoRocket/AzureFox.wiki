@@ -15,13 +15,13 @@ ordinary standalone VMs.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo vmss --output table
+azurefox vmss --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo vmss --output json
+azurefox vmss --output json
 ```
 
 ## When To Use It

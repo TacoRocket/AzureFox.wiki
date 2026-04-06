@@ -15,13 +15,13 @@ near-usable credential clue and you want the shortest honest path to the likely 
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo chains credential-path --output table
+azurefox chains credential-path --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo chains credential-path --output json
+azurefox chains credential-path --output json
 ```
 
 ## When To Use It

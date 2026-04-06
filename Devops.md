@@ -17,13 +17,13 @@ changing Azure state or reintroducing it after cleanup.
 This command needs a specific Azure DevOps organization target.
 
 ```bash
-AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output table
+AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output table
 ```
 
 For saved structured output:
 
 ```bash
-AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output json
+AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output json
 ```
 
 ## When To Use It

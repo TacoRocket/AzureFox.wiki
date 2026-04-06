@@ -15,13 +15,13 @@ service-specific detail.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo databases --output table
+azurefox databases --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo databases --output json
+azurefox databases --output json
 ```
 
 ## When To Use It

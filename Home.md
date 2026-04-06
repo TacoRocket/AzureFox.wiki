@@ -49,65 +49,65 @@ pip install azurefox
 Run a quick identity sanity check:
 
 ```bash
-azurefox --outdir ./azurefox-demo whoami --output table
+azurefox whoami --output table
 ```
 
 Run a fast environment-shape check:
 
 ```bash
-azurefox --outdir ./azurefox-demo inventory --output table
+azurefox inventory --output table
 ```
 
 Run a broader grouped sweep:
 
 ```bash
-azurefox --outdir ./azurefox-demo all-checks --output table
+azurefox all-checks --output table
 ```
 
 Run one section when you want a narrower grouped pass:
 
 ```bash
-azurefox --outdir ./azurefox-demo all-checks --section identity --output table
+azurefox all-checks --section identity --output table
 ```
 
 Run targeted follow-up when configuration, secrets, or data paths matter most:
 
 ```bash
-azurefox --outdir ./azurefox-demo arm-deployments --output table
-azurefox --outdir ./azurefox-demo env-vars --output table
-azurefox --outdir ./azurefox-demo keyvault --output table
-azurefox --outdir ./azurefox-demo tokens-credentials --output table
-azurefox --outdir ./azurefox-demo storage --output table
+azurefox arm-deployments --output table
+azurefox env-vars --output table
+azurefox keyvault --output table
+azurefox tokens-credentials --output table
+azurefox storage --output table
 ```
 
 Run resource and network follow-up when the interesting path is a named deployment surface, service
 boundary, or ingress path:
 
 ```bash
-azurefox --outdir ./azurefox-demo automation --output table
-AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output table
-azurefox --outdir ./azurefox-demo endpoints --output table
-azurefox --outdir ./azurefox-demo application-gateway --output table
-azurefox --outdir ./azurefox-demo network-effective --output table
+azurefox automation --output table
+AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output table
+azurefox endpoints --output table
+azurefox application-gateway --output table
+azurefox network-effective --output table
 ```
 
 Run compute follow-up when the important question is which workload, cluster, host, or offline disk
 path matters first:
 
 ```bash
-azurefox --outdir ./azurefox-demo workloads --output table
-azurefox --outdir ./azurefox-demo app-services --output table
-azurefox --outdir ./azurefox-demo functions --output table
-azurefox --outdir ./azurefox-demo aks --output table
-azurefox --outdir ./azurefox-demo vms --output table
+azurefox workloads --output table
+azurefox app-services --output table
+azurefox functions --output table
+azurefox aks --output table
+azurefox vms --output table
 ```
 
 Run orchestration follow-up when you want either a targeted grouped path or a broad transitional
 sweep:
 
 ```bash
-azurefox --outdir ./azurefox-demo chains credential-path --output table
-azurefox --outdir ./azurefox-demo all-checks --section identity --output table
+azurefox chains credential-path --output table
+azurefox all-checks --section identity --output table
 ```
 
 The examples use portable relative paths so they read cleanly on macOS, Linux, and Windows.

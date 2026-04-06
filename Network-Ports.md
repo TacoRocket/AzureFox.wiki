@@ -14,13 +14,13 @@ pretending that rule data alone proves end-to-end reachability.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo network-ports --output table
+azurefox network-ports --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo network-ports --output json
+azurefox network-ports --output json
 ```
 
 ## When To Use It

@@ -14,13 +14,13 @@ an access path.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo role-trusts --output table
+azurefox role-trusts --output table
 ```
 
 For deeper correlation:
 
 ```bash
-azurefox --outdir ./azurefox-demo role-trusts --output json
+azurefox role-trusts --output json
 ```
 
 ## When To Use It

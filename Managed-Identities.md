@@ -14,13 +14,13 @@ that identity in practice?"
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo managed-identities --output table
+azurefox managed-identities --output table
 ```
 
 For structured review:
 
 ```bash
-azurefox --outdir ./azurefox-demo managed-identities --output json
+azurefox managed-identities --output json
 ```
 
 ## When To Use It

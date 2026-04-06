@@ -15,13 +15,13 @@ exposes weaker edge controls.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo application-gateway --output table
+azurefox application-gateway --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo application-gateway --output json
+azurefox application-gateway --output json
 ```
 
 ## When To Use It

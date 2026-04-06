@@ -16,13 +16,13 @@ backend, or service-specific detail.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo api-mgmt --output table
+azurefox api-mgmt --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo api-mgmt --output json
+azurefox api-mgmt --output json
 ```
 
 ## When To Use It

@@ -149,66 +149,66 @@ Then pivot based on what you learn:
 For a fast identity pass:
 
 ```bash
-azurefox --outdir ./azurefox-demo inventory --output table
-azurefox --outdir ./azurefox-demo whoami --output table
-azurefox --outdir ./azurefox-demo principals --output table
-azurefox --outdir ./azurefox-demo permissions --output table
-azurefox --outdir ./azurefox-demo privesc --output table
+azurefox inventory --output table
+azurefox whoami --output table
+azurefox principals --output table
+azurefox permissions --output table
+azurefox privesc --output table
 ```
 
 For a quick secrets-oriented follow-up:
 
 ```bash
-azurefox --outdir ./azurefox-demo keyvault --output table
-azurefox --outdir ./azurefox-demo tokens-credentials --output table
+azurefox keyvault --output table
+azurefox tokens-credentials --output table
 ```
 
 For configuration and data-surface follow-up:
 
 ```bash
-azurefox --outdir ./azurefox-demo arm-deployments --output table
-azurefox --outdir ./azurefox-demo env-vars --output table
-azurefox --outdir ./azurefox-demo storage --output table
+azurefox arm-deployments --output table
+azurefox env-vars --output table
+azurefox storage --output table
 ```
 
 For resource and network follow-up:
 
 ```bash
-azurefox --outdir ./azurefox-demo automation --output table
-AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output table
-azurefox --outdir ./azurefox-demo endpoints --output table
-azurefox --outdir ./azurefox-demo application-gateway --output table
-azurefox --outdir ./azurefox-demo network-effective --output table
+azurefox automation --output table
+AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output table
+azurefox endpoints --output table
+azurefox application-gateway --output table
+azurefox network-effective --output table
 ```
 
 For compute follow-up:
 
 ```bash
-azurefox --outdir ./azurefox-demo workloads --output table
-azurefox --outdir ./azurefox-demo app-services --output table
-azurefox --outdir ./azurefox-demo functions --output table
-azurefox --outdir ./azurefox-demo aks --output table
-azurefox --outdir ./azurefox-demo vms --output table
+azurefox workloads --output table
+azurefox app-services --output table
+azurefox functions --output table
+azurefox aks --output table
+azurefox vms --output table
 ```
 
 For orchestration follow-up:
 
 ```bash
-azurefox --outdir ./azurefox-demo chains credential-path --output table
-azurefox --outdir ./azurefox-demo all-checks --section identity --output table
+azurefox chains credential-path --output table
+azurefox all-checks --section identity --output table
 ```
 
 If you want broader grouped runs instead of individual commands:
 
 ```bash
-azurefox --outdir ./azurefox-demo all-checks --section core --output table
-azurefox --outdir ./azurefox-demo all-checks --section identity --output table
-azurefox --outdir ./azurefox-demo all-checks --section config --output table
-azurefox --outdir ./azurefox-demo all-checks --section secrets --output table
-azurefox --outdir ./azurefox-demo all-checks --section resource --output table
-azurefox --outdir ./azurefox-demo all-checks --section network --output table
-azurefox --outdir ./azurefox-demo all-checks --section compute --output table
-azurefox --outdir ./azurefox-demo all-checks --section storage --output table
+azurefox all-checks --section core --output table
+azurefox all-checks --section identity --output table
+azurefox all-checks --section config --output table
+azurefox all-checks --section secrets --output table
+azurefox all-checks --section resource --output table
+azurefox all-checks --section network --output table
+azurefox all-checks --section compute --output table
+azurefox all-checks --section storage --output table
 ```
 
 That gives you wider artifact packages, but the command guides below are still the best place to

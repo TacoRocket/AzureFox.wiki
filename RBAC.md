@@ -15,13 +15,13 @@ skipping straight to summary conclusions.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo rbac --output table
+azurefox rbac --output table
 ```
 
 For deeper review or correlation:
 
 ```bash
-azurefox --outdir ./azurefox-demo rbac --output json
+azurefox rbac --output json
 ```
 
 ## When To Use It

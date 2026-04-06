@@ -15,13 +15,13 @@ detail.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo app-services --output table
+azurefox app-services --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo app-services --output json
+azurefox app-services --output json
 ```
 
 ## When To Use It

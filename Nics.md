@@ -14,13 +14,13 @@ whether to pursue ingress, port, or workload-specific follow-up.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo nics --output table
+azurefox nics --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo nics --output json
+azurefox nics --output json
 ```
 
 ## When To Use It

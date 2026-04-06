@@ -15,13 +15,13 @@ belong to?"
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo endpoints --output table
+azurefox endpoints --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo endpoints --output json
+azurefox endpoints --output json
 ```
 
 ## When To Use It

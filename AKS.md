@@ -16,13 +16,13 @@ Kubernetes-internal detail.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo aks --output table
+azurefox aks --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo aks --output json
+azurefox aks --output json
 ```
 
 ## When To Use It

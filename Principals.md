@@ -15,13 +15,13 @@ review.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo principals --output table
+azurefox principals --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo principals --output json
+azurefox principals --output json
 ```
 
 ## When To Use It

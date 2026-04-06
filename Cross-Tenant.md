@@ -15,13 +15,13 @@ into the environment.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo cross-tenant --output table
+azurefox cross-tenant --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo cross-tenant --output json
+azurefox cross-tenant --output json
 ```
 
 ## When To Use It

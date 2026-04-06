@@ -14,13 +14,13 @@ the most operationally important RBAC access.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo permissions --output table
+azurefox permissions --output table
 ```
 
 For a saved artifact you can sort or correlate later:
 
 ```bash
-azurefox --outdir ./azurefox-demo permissions --output json
+azurefox permissions --output json
 ```
 
 ## When To Use It

@@ -14,13 +14,13 @@ which service family deserves attention first.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo inventory --output table
+azurefox inventory --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox --outdir ./azurefox-demo inventory --output json
+azurefox inventory --output json
 ```
 
 ## When To Use It

@@ -16,13 +16,13 @@ handoff-heavy workflows.
 For a broad run:
 
 ```bash
-azurefox --outdir ./azurefox-demo all-checks --output table
+azurefox all-checks --output table
 ```
 
 For a narrower section run:
 
 ```bash
-azurefox --outdir ./azurefox-demo all-checks --section identity --output table
+azurefox all-checks --section identity --output table
 ```
 
 ## When To Use It

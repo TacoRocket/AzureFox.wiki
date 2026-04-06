@@ -15,13 +15,13 @@ dumps.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo dns --output table
+azurefox dns --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo dns --output json
+azurefox dns --output json
 ```
 
 ## When To Use It

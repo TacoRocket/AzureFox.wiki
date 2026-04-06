@@ -16,13 +16,13 @@ code, or trigger detail.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo functions --output table
+azurefox functions --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo functions --output json
+azurefox functions --output json
 ```
 
 ## When To Use It

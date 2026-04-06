@@ -15,13 +15,13 @@ permissive trust boundaries across the estate?"
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo resource-trusts --output table
+azurefox resource-trusts --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo resource-trusts --output json
+azurefox resource-trusts --output json
 ```
 
 ## When To Use It

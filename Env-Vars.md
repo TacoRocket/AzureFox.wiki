@@ -14,13 +14,13 @@ trust-changing, or useful for the next pivot.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo env-vars --output table
+azurefox env-vars --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo env-vars --output json
+azurefox env-vars --output json
 ```
 
 ## When To Use It

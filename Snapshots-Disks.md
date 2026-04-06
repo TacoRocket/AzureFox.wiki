@@ -16,13 +16,13 @@ live VM itself.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo snapshots-disks --output table
+azurefox snapshots-disks --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo snapshots-disks --output json
+azurefox snapshots-disks --output json
 ```
 
 ## When To Use It

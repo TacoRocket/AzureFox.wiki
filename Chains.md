@@ -18,13 +18,13 @@ shipped commands fit together.
 The shipped family is intentionally narrow today: `credential-path`.
 
 ```bash
-azurefox --outdir ./azurefox-demo chains credential-path --output table
+azurefox chains credential-path --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo chains credential-path --output json
+azurefox chains credential-path --output json
 ```
 
 ## When To Use It

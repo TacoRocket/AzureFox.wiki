@@ -14,13 +14,13 @@ mint tokens, or lead to the most useful secret follow-up first.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo tokens-credentials --output table
+azurefox tokens-credentials --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox --outdir ./azurefox-demo tokens-credentials --output json
+azurefox tokens-credentials --output json
 ```
 
 ## When To Use It

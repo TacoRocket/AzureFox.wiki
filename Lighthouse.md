@@ -14,13 +14,13 @@ subscription or resource groups you are reviewing.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo lighthouse --output table
+azurefox lighthouse --output table
 ```
 
 For saved structured review:
 
 ```bash
-azurefox --outdir ./azurefox-demo lighthouse --output json
+azurefox lighthouse --output json
 ```
 
 ## When To Use It

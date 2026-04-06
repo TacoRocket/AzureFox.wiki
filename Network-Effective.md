@@ -15,13 +15,13 @@ inbound rules in isolation.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo network-effective --output table
+azurefox network-effective --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo network-effective --output json
+azurefox network-effective --output json
 ```
 
 ## When To Use It

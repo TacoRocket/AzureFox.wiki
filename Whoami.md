@@ -15,13 +15,13 @@ using before you trust any later output.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo whoami --output table
+azurefox whoami --output table
 ```
 
 If you want a saved structured artifact for later review:
 
 ```bash
-azurefox --outdir ./azurefox-demo whoami --output json
+azurefox whoami --output json
 ```
 
 ## When To Use It

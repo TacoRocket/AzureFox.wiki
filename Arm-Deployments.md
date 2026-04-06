@@ -14,13 +14,13 @@ what resources exist right now.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo arm-deployments --output table
+azurefox arm-deployments --output table
 ```
 
 For a saved structured artifact:
 
 ```bash
-azurefox --outdir ./azurefox-demo arm-deployments --output json
+azurefox arm-deployments --output json
 ```
 
 ## When To Use It

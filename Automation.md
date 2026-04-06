@@ -16,13 +16,13 @@ cross-boundary control in the environment.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo automation --output table
+azurefox automation --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo automation --output json
+azurefox automation --output json
 ```
 
 ## When To Use It

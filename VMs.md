@@ -14,13 +14,13 @@ detail.
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo vms --output table
+azurefox vms --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo vms --output json
+azurefox vms --output json
 ```
 
 ## When To Use It

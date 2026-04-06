@@ -14,13 +14,13 @@ foothold into more control?"
 ## Run It
 
 ```bash
-azurefox --outdir ./azurefox-demo privesc --output table
+azurefox privesc --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox --outdir ./azurefox-demo privesc --output json
+azurefox privesc --output json
 ```
 
 ## When To Use It

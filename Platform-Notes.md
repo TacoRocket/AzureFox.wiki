@@ -68,7 +68,7 @@ For first runs on any platform:
 
 ```bash
 pip install azurefox
-azurefox --outdir ./azurefox-demo whoami --output table
+azurefox whoami --output table
 ```
 
 If that works, the rest of the command surface should feel familiar.
