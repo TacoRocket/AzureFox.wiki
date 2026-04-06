@@ -10,9 +10,9 @@ They are written to answer four practical questions quickly:
 - what to do next if the command finds something important
 
 The current command-guide pass covers `core`, `identity`, `config`, `secrets`, `storage`,
-`resource`, `network`, and `compute` because those sections usually establish orientation,
-privilege context, configuration shape, trust boundaries, ingress posture, workload consequence,
-and the first high-value data and secret paths earliest.
+`resource`, `network`, `compute`, and `orchestration` because those sections usually establish
+orientation, privilege context, configuration shape, trust boundaries, ingress posture, workload
+consequence, and the first high-value data and secret paths earliest.
 
 ## Core Command Guides
 
@@ -26,6 +26,7 @@ and the first high-value data and secret paths earliest.
 - [permissions](Permissions)
 - [privesc](Privesc)
 - [role-trusts](Role-Trusts)
+- [cross-tenant](Cross-Tenant)
 - [lighthouse](Lighthouse)
 - [auth-policies](Auth-Policies)
 - [managed-identities](Managed-Identities)
@@ -57,6 +58,7 @@ and the first high-value data and secret paths earliest.
 
 - [dns](DNS)
 - [endpoints](Endpoints)
+- [application-gateway](Application-Gateway)
 - [network-effective](Network-Effective)
 - [network-ports](Network-Ports)
 - [nics](Nics)
@@ -71,11 +73,22 @@ and the first high-value data and secret paths earliest.
 - [vmss](VMSS)
 - [snapshots-disks](Snapshots-Disks)
 
+## Orchestration Command Guides
+
+### Chain Families
+
+- [chains](Chains)
+- [chains credential-path](Chains-Credential-Path)
+
+### Transitional Grouped Sweeps
+
+- [all-checks](All-Checks)
+
 ## Planned Buckets
 
 These category buckets are reserved now so the wiki can scale without constant sidebar reshuffling:
 
-- orchestration: `all-checks`
+- investigations: targeted workflows and future generic workflows
 
 ## Recommended Reading Order
 
@@ -91,6 +104,7 @@ Then pivot based on what you learn:
 - use [RBAC](RBAC) when you need the underlying assignment evidence
 - use [Privesc](Privesc) when you want the most credible escalation paths first
 - use [Role Trusts](Role-Trusts) when indirect control matters more than direct RBAC
+- use [Cross-Tenant](Cross-Tenant) when the real control boundary may extend into another tenant
 - use [Auth Policies](Auth-Policies) when tenant-wide identity posture may change how risky a
   finding really is
 - use [Managed Identities](Managed-Identities) when workload-linked Azure identities look more
@@ -113,6 +127,8 @@ Then pivot based on what you learn:
   software-supply posture matters more than generic inventory
 - use [Endpoints](Endpoints) when you need the fastest ingress-first view of what looks externally
   reachable
+- use [Application-Gateway](Application-Gateway) when the shared ingress tier matters more than any
+  one public hostname
 - use [Network-Effective](Network-Effective) when you need the combined network picture instead of
   any one endpoint or rule table
 - use [Workloads](Workloads) when you want the fastest joined workload view across exposure and
@@ -121,6 +137,12 @@ Then pivot based on what you learn:
   [VMSS](VMSS) when one compute family now matters more than the cross-service overview
 - use [Snapshots-Disks](Snapshots-Disks) when the more useful follow-up path may be an offline
   disk or snapshot behind the live workload
+- use [Chains](Chains) when one honest grouped path story is more useful than reading several flat
+  command outputs separately
+- use [chains credential-path](Chains-Credential-Path) when the key problem is a visible
+  credential clue and you need the shortest route to the likely downstream target
+- use [All-Checks](All-Checks) when you still want a broad repeatable sweep and organized grouped
+  artifacts
 
 ## Practical Pattern
 
@@ -155,6 +177,7 @@ For resource and network follow-up:
 azurefox --outdir ./azurefox-demo automation --output table
 AZUREFOX_DEVOPS_ORG=<org-name> azurefox --outdir ./azurefox-demo devops --output table
 azurefox --outdir ./azurefox-demo endpoints --output table
+azurefox --outdir ./azurefox-demo application-gateway --output table
 azurefox --outdir ./azurefox-demo network-effective --output table
 ```
 
@@ -166,6 +189,13 @@ azurefox --outdir ./azurefox-demo app-services --output table
 azurefox --outdir ./azurefox-demo functions --output table
 azurefox --outdir ./azurefox-demo aks --output table
 azurefox --outdir ./azurefox-demo vms --output table
+```
+
+For orchestration follow-up:
+
+```bash
+azurefox --outdir ./azurefox-demo chains credential-path --output table
+azurefox --outdir ./azurefox-demo all-checks --section identity --output table
 ```
 
 If you want broader grouped runs instead of individual commands:

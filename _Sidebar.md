@@ -23,6 +23,7 @@
 - [permissions](Permissions)
 - [privesc](Privesc)
 - [role-trusts](Role-Trusts)
+- [cross-tenant](Cross-Tenant)
 - [lighthouse](Lighthouse)
 - [auth-policies](Auth-Policies)
 - [managed-identities](Managed-Identities)
@@ -70,6 +71,7 @@
 - [nics](Nics)
 - [dns](DNS)
 - [endpoints](Endpoints)
+- [application-gateway](Application-Gateway)
 - [network-effective](Network-Effective)
 - [network-ports](Network-Ports)
 
@@ -88,10 +90,17 @@
 
 </details>
 
-<details>
+<details open>
 <summary>Orchestration</summary>
 
-- `all-checks` (coming soon)
+**Chain Families**
+
+- [chains](Chains)
+- [chains credential-path](Chains-Credential-Path)
+
+**Grouped Sweeps**
+
+- [all-checks](All-Checks)
 
 </details>
 
