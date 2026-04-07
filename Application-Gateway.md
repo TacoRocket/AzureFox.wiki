@@ -38,6 +38,21 @@ azurefox application-gateway --output json
 - weak, missing, or disabled WAF posture
 - summaries that explain why one gateway matters more than a quieter single-purpose edge object
 
+## What The Table Usually Shows
+
+The table is meant to compress shared-ingress context into one row per gateway:
+
+- `gateway` names the Application Gateway
+- `exposure` shows whether the edge is public, private, or mixed
+- `routing` shows listener and rule breadth
+- `backends` shows how much downstream reach sits behind the gateway
+- `waf` tells you whether visible protection looks absent, weak, or stronger
+- `why it matters` turns that combination into an operator signal
+
+In the sample output, the strongest row is a public shared gateway with four listeners, four rules,
+five backend targets, and WAF disabled. That is the intended reading pattern: public shared edge
+first, then routing breadth, then WAF weakness.
+
 ## Why It Matters
 
 Application Gateway can be the shared choke point between the internet and several internal Azure

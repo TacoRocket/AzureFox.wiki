@@ -42,6 +42,21 @@ azurefox chains credential-path --output json
 - short next-review guidance that makes the right follow-up obvious
 - the top rows first, because the output is meant to be read as a priority queue
 
+## What The Table Usually Shows
+
+The current shipped family is `credential-path`, so the grouped table is built around path rows
+such as:
+
+- `priority` for stack ranking
+- source `asset` and `setting`
+- likely `target`
+- `target resolution` and `visible targets` for the confidence boundary
+- `next review` for the immediate follow-up command
+- a short `note` explaining why the row landed where it did
+
+That shape is intentional. A chain row should read like a joined answer: what the clue is tied to,
+how strong the target story is, and where the operator should go next.
+
 ## Why It Matters
 
 Many real Azure attack paths are not hidden inside one table.
