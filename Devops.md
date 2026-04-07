@@ -47,23 +47,6 @@ AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output json
 - variable groups with secret-bearing or Key Vault-backed inputs
 - target clues that suggest App Service, Functions, AKS, ARM, or broader Azure deployment behavior
 
-## What The Table Usually Shows
-
-The table is designed to make one pipeline row tell the Azure change story quickly:
-
-- `project`, `pipeline`, and `repo` identify the named definition
-- `triggers` tells you whether it runs automatically, on schedule, or only by hand
-- `azure access` shows the Azure-facing connection and auth type
-- `secret support` shows whether variable groups or Key Vault-backed inputs are in play
-- `target clues` points toward the likely Azure surface being changed
-- `next review` tells you which command should validate that path
-- `why it matters` turns the row into an operator-first summary
-
-In the sample output, the strongest rows combine auto-trigger posture, Azure-facing service
-connections, secret-bearing support, and direct follow-ons into `aks`, `arm-deployments`,
-`permissions`, `role-trusts`, and `keyvault`. That is the intended reading pattern: identify the
-named Azure change path, then pivot immediately.
-
 ## Why It Matters
 
 Azure DevOps can be where source control, deployment logic, Azure access, and sensitive supporting

@@ -23,6 +23,14 @@ For saved structured output:
 azurefox keyvault --output json
 ```
 
+## Example Table Output
+
+| vault | public network | default action | private endpoint | purge protection | rbac mode |
+| --- | --- | --- | --- | --- | --- |
+| `kvlabopen01` | `Enabled` | `implicit allow (ACL omitted)` | `no` | `no` | `no` |
+| `kvlabdeny01` | `Enabled` | `Deny` | `no` | `yes` | `yes` |
+| `kvlabhybrid01` | `Enabled` | `Deny` | `yes` | `yes` | `yes` |
+
 ## When To Use It
 
 - when the environment has multiple Key Vaults and you need to prioritize them

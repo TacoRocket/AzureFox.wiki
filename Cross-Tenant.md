@@ -48,20 +48,6 @@ azurefox cross-tenant --output json
 - summaries that explain why one outside-tenant path deserves attention before quieter local
   identity detail
 
-## What The Table Usually Shows
-
-The table is built so each row reads like one outside-tenant control or trust clue:
-
-- `signal` gives the named relationship or policy surface
-- `type` tells you whether the row is Lighthouse, an external service principal, or tenant policy
-- `tenant` and `scope` show where the outside relationship lives
-- `posture` compresses the strongest attributes into one operator-first field
-- `attack path` and `why it matters` explain the practical control story
-
-In the sample output, the first row is a subscription-scope Lighthouse relationship with `Owner` in
-the posture field. That is exactly the kind of row that should rise first, because it changes who
-may already control the environment.
-
 ## Why It Matters
 
 An environment can look local at first glance while important control or trust paths actually live

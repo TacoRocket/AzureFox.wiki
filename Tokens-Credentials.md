@@ -23,6 +23,14 @@ For a saved structured artifact:
 azurefox tokens-credentials --output json
 ```
 
+## Example Table Output
+
+| asset | kind | surface | access path | priority | operator signal | next review |
+| --- | --- | --- | --- | --- | --- | --- |
+| `app-public-api` | `AppService` | `plain-text-secret` | `app-setting` | `high` | `setting=DB_PASSWORD` | Check `env-vars` for exact setting context. |
+| `func-orders` | `FunctionApp` | `plain-text-secret` | `app-setting` | `high` | `setting=AzureWebJobsStorage` | Check `env-vars` for exact setting context. |
+| `vm-web-01` | `VM` | `managed-identity-token` | `imds` | `high` | `public-ip=52.160.10.20; identities=1` | Check `endpoints`, then `managed-identities` and `permissions`. |
+
 ## When To Use It
 
 - when the environment has many apps or workloads and you need to narrow secret review fast

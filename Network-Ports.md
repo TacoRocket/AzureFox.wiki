@@ -23,6 +23,14 @@ For saved structured output:
 azurefox network-ports --output json
 ```
 
+## Example Table Output
+
+| asset | endpoint | protocol | port | allow source | confidence |
+| --- | --- | --- | --- | --- | --- |
+| `vm-web-01` | `52.160.10.20` | `TCP` | `22` | `Any via nic-nsg:.../allow-ssh-internet` | `high` |
+| `vm-web-01` | `52.160.10.20` | `TCP` | `443` | `AzureLoadBalancer via subnet-nsg:.../allow-https...` | `medium` |
+| `vm-web-01` | `52.160.10.20` | `TCP` | `8080` | `10.20.0.0/16 via subnet-nsg:.../allow-app-port` | `low` |
+
 ## When To Use It
 
 - when inbound rule posture is the clearest next network question

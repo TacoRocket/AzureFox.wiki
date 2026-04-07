@@ -23,6 +23,13 @@ For saved structured output:
 azurefox nics --output json
 ```
 
+## Example Table Output
+
+| nic | attached asset | private ips | public ip refs | subnet / vnet | nsg |
+| --- | --- | --- | --- | --- | --- |
+| `nic-web-01` | `vm-web-01` | `10.0.1.4` | `pip-web-01` | `subnet=vnet-app; vnet=vnet-workload` | `nsg-web` |
+| `nic-db-01` | `-` | `10.0.2.5, 10.0.2.6` |  | `subnet=vnet-db; vnet=vnet-workload` | `-` |
+
 ## When To Use It
 
 - when you need interface, subnet, and NSG grounding for later network reasoning

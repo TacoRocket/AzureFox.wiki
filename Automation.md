@@ -25,6 +25,13 @@ For saved structured output:
 azurefox automation --output json
 ```
 
+## Example Table Output
+
+| automation account | identity | execution | triggers | workers | assets |
+| --- | --- | --- | --- | --- | --- |
+| `aa-hybrid-prod` | `SystemAssigned` | `published=6/7; job-schedules=5` | `schedules=4; webhooks=2` | `groups=1` | `cred=2; cert=1; conn=2; vars=5 (4 enc)` |
+| `aa-lab-quiet` | `none` | `published=1/2; job-schedules=1` | `schedules=1; webhooks=0` | `groups=0` | `cred=0; cert=0; conn=1; vars=2 (1 enc)` |
+
 ## When To Use It
 
 - when Azure Automation may be acting as a recurring execution or persistence surface

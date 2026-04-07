@@ -24,6 +24,12 @@ If you want a saved structured artifact for later review:
 azurefox whoami --output json
 ```
 
+## Example Table Output
+
+| subscription | principal | type | token | scope |
+| --- | --- | --- | --- | --- |
+| `azurefox-lab-sub` | `azurefox-lab-sp` | `ServicePrincipal` | `fixture` | `azurefox-lab-sub` |
+
 ## When To Use It
 
 - at the start of every new session

@@ -25,6 +25,14 @@ For saved structured output:
 azurefox snapshots-disks --output json
 ```
 
+## Example Table Output
+
+| asset | kind | priority | attachment / source | sharing / export | encryption |
+| --- | --- | --- | --- | --- | --- |
+| `data-detached-legacy` | `disk` | `detached, public-net, allow-all, shared=3, disk-access` | `detached` | `policy=AllowAll; public=Enabled; max-shares=3; disk-access=yes` | `type=EncryptionAtRestWithPlatformKey; des=no; size=512g` |
+| `data-detached-legacy-snap` | `snapshot` | `offline-copy, public-net, allow-all, disk-access` | `source=data-detached-legacy; incremental=yes` | `policy=AllowAll; public=Enabled; disk-access=yes` | `type=EncryptionAtRestWithPlatformKey; des=no; size=512g` |
+| `vm-web-01-os-snap` | `snapshot` | `offline-copy` | `source=vm-web-01-os; incremental=yes` | `policy=AllowPrivate; public=Disabled` | `type=EncryptionAtRestWithCustomerKey; des=yes; os=Linux; size=128g` |
+
 ## When To Use It
 
 - when detached disks, snapshots, or export posture may reveal a cleaner path than interacting with

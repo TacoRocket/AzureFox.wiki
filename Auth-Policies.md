@@ -23,6 +23,14 @@ For a saved artifact:
 azurefox auth-policies --output json
 ```
 
+## Example Table Output
+
+| policy | state | scope | operator signal |
+| --- | --- | --- | --- |
+| `Security Defaults` | `disabled` | `tenant` | Security defaults are disabled for the tenant. |
+| `Authorization Policy` | `configured` | `tenant` | `guest invites: everyone; users can register apps; self-service permission grant policies assigned` |
+| `CA002: Block legacy auth` | `disabled` | `users:all, apps:all` | `state: disabled; grants: block` |
+
 ## When To Use It
 
 - early in identity review when tenant-wide policy posture matters

@@ -25,6 +25,12 @@ For saved structured output:
 azurefox functions --output json
 ```
 
+## Example Table Output
+
+| function app | hostname | runtime | identity | deployment | posture |
+| --- | --- | --- | --- | --- | --- |
+| `func-orders` | `func-orders.azurewebsites.net` | `PYTHON|3.11; functions=~4` | `SystemAssigned, UserAssigned; user-assigned=1` | `storage=plain-text; kv-refs=1` | `https=yes; tls=1.2; ftps=Disabled; always-on=yes` |
+
 ## When To Use It
 
 - when serverless workloads may be more important than they first appear

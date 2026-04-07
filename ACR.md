@@ -25,6 +25,12 @@ For saved structured output:
 azurefox acr --output json
 ```
 
+## Example Table Output
+
+| registry | login server | auth | exposure | depth | posture |
+| --- | --- | --- | --- | --- | --- |
+| `acr-public-legacy` | `acr-public-legacy.azurecr.io` | `admin=yes; anon-pull=yes` | `public=Enabled; default=Allow; pe=0` | `webhooks=2; enabled=1; wide-scopes=1` | `Standard; bypass=AzureServices; trust=disabled` |
+
 ## When To Use It
 
 - when container registries may be a stronger supply-path concern than general workload inventory

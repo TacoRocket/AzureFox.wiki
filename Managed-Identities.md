@@ -23,6 +23,12 @@ For structured review:
 azurefox managed-identities --output json
 ```
 
+## Example Table Output
+
+| identity | type | attached to | operator signal | next review |
+| --- | --- | --- | --- | --- |
+| `ua-app` | `userAssigned` | `vm-web-01` | Public VM workload pivot; direct control visible. | Check `permissions`, then `vms`. |
+
 ## When To Use It
 
 - when service principals and managed identities look more important than user accounts

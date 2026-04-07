@@ -24,6 +24,14 @@ For saved structured output:
 azurefox databases --output json
 ```
 
+## Example Table Output
+
+| server | engine | endpoint | identity | inventory | exposure |
+| --- | --- | --- | --- | --- | --- |
+| `sql-public-legacy` | `AzureSql` | `sql-public-legacy.database.windows.net` | `-` | `dbs=2; orders,reporting` | `fqdn; public=Enabled` |
+| `pg-public-legacy` | `PostgreSqlFlexible` | `pg-public-legacy.postgres.database.azure.com` | `-` | `dbs=2; app,orders` | `fqdn; public=Enabled` |
+| `sql-ops-01` | `AzureSql` | `sql-ops-01.database.windows.net` | `SystemAssigned` | `dbs=1; appdb` | `fqdn; public=Disabled` |
+
 ## When To Use It
 
 - when data platforms are likely to be more consequential than general workload inventory

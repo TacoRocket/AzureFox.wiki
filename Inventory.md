@@ -23,6 +23,12 @@ For a saved structured artifact:
 azurefox inventory --output json
 ```
 
+## Example Table Output
+
+| resource groups | resources | top type | issues |
+| --- | --- | --- | --- |
+| `4` | `30` | `Microsoft.ContainerService/managedClusters` | `0` |
+
 ## When To Use It
 
 - at the start of a new subscription review

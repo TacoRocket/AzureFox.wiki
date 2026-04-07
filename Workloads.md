@@ -23,6 +23,14 @@ For saved structured output:
 azurefox workloads --output json
 ```
 
+## Example Table Output
+
+| workload | kind | identity | endpoints | ingress |
+| --- | --- | --- | --- | --- |
+| `vm-web-01` | `VM` | `UserAssigned; ids=1` | `52.160.10.20` | `direct-vm-ip` |
+| `app-empty-mi` | `AppService` | `SystemAssigned` | `app-empty-mi.azurewebsites.net` | `azurewebsites-default-hostname` |
+| `app-public-api` | `AppService` | `SystemAssigned` | `app-public-api.azurewebsites.net` | `azurewebsites-default-hostname` |
+
 ## When To Use It
 
 - when you want a joined workload-first view instead of separate compute, endpoint, and identity

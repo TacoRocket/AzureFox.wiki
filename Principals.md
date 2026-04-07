@@ -24,6 +24,13 @@ For saved structured output:
 azurefox principals --output json
 ```
 
+## Example Table Output
+
+| principal | type | roles | assignments | identity context | current |
+| --- | --- | --- | --- | --- | --- |
+| `azurefox-lab-sp` | `ServicePrincipal` | `Owner` | `1` | `identities=ua-app; attached=1` | `yes` |
+| `operator@lab.local` | `User` | `Reader` | `1` | `-` | `no` |
+
 ## When To Use It
 
 - after [Whoami](Whoami) confirms your session is correct

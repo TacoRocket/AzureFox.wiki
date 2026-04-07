@@ -23,6 +23,13 @@ For a saved structured artifact:
 azurefox storage --output json
 ```
 
+## Example Table Output
+
+| account | exposure | auth / transport | protocols | inventory |
+| --- | --- | --- | --- | --- |
+| `stlabpub01` | `blob-public=yes; public-net=enabled; default=Allow` | `shared-key=yes; tls=TLS1_0; https-only=no` | `hns=no; sftp=no; nfs=no` | `blob=3; file=1; queue=2` |
+| `stlabpriv01` | `blob-public=no; public-net=disabled; default=Deny` | `shared-key=no; tls=TLS1_2; https-only=yes` | `hns=yes; sftp=yes; nfs=no` | `blob=2; table=1` |
+
 ## When To Use It
 
 - when storage accounts are likely to be the shortest path to useful data

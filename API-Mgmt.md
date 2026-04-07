@@ -25,6 +25,12 @@ For saved structured output:
 azurefox api-mgmt --output json
 ```
 
+## Example Table Output
+
+| service | gateway | identity | inventory | exposure | posture |
+| --- | --- | --- | --- | --- | --- |
+| `apim-edge-01` | `apim-edge-01.azure-api.net; api.contoso.com` | `SystemAssigned` | `apis=2; subs=3; backends=1; named-values=2` | `gateway=2; management=1; portal=1; public=Enabled` | `Developer; vnet=External; gateway=yes; devportal=Enabled; kv-backed=1` |
+
 ## When To Use It
 
 - when APIM may be acting as the public edge or control point for internal APIs

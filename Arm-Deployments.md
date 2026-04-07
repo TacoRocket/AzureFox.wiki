@@ -23,6 +23,14 @@ For a saved structured artifact:
 azurefox arm-deployments --output json
 ```
 
+## Example Table Output
+
+| deployment | scope | state | outputs | linked refs |
+| --- | --- | --- | --- | --- |
+| `app-failed` | `rg:rg-app` | `Failed` | `0` | `-` |
+| `sub-foundation` | `sub:...2222` | `Succeeded` | `2` | `template=example.blob.core.windows.net/...` |
+| `kv-secrets` | `rg:rg-secrets` | `Succeeded` | `1` | `parameters=example.blob.core.windows.net/...` |
+
 ## When To Use It
 
 - when static inventory alone does not explain why the environment looks the way it does

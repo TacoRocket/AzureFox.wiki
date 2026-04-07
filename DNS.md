@@ -24,6 +24,14 @@ For saved structured output:
 azurefox dns --output json
 ```
 
+## Example Table Output
+
+| zone | kind | inventory | namespace |
+| --- | --- | --- | --- |
+| `corp.example.com` | `public` | `records=9/10000` | `ns=4` |
+| `partner.example.net` | `public` | `records=4/10000` | `ns=4` |
+| `privatelink.database.windows.net` | `private` | `records=6/25000` | `vnet-links=2; reg-links=1; pe-refs=2` |
+
 ## When To Use It
 
 - when namespace posture matters more than individual records

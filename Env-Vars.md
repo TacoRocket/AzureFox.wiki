@@ -23,6 +23,14 @@ For saved structured output:
 azurefox env-vars --output json
 ```
 
+## Example Table Output
+
+| workload | kind | setting | value type | signal | next review |
+| --- | --- | --- | --- | --- | --- |
+| `app-public-api` | `AppService` | `DB_PASSWORD` | `plain-text` | `sensitive-name` | Check `tokens-credentials` first. |
+| `func-orders` | `FunctionApp` | `PAYMENT_API_KEY` | `keyvault-ref` | `sensitive-name; keyvault-ref` | Check `keyvault`, then `managed-identities`. |
+| `app-public-api` | `AppService` | `API_BASE_URL` | `plain-text` | `-` | Check `managed-identities`. |
+
 ## When To Use It
 
 - when app and function configuration may reveal the next step faster than general inventory

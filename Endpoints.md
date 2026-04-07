@@ -45,20 +45,6 @@ azurefox endpoints --output json
 - source asset context in the same row
 - summaries that explain why an endpoint matters without claiming confirmed listener proof
 
-## What The Table Usually Shows
-
-The table is intentionally simple because the goal is fast ingress triage:
-
-- `endpoint` is the string an operator will actually recognize first
-- `asset` tells you what owns it
-- `kind` and `family` tell you what class of Azure surface produced it
-- `ingress` tells you what sort of exposure clue it represents
-- `why it matters` tells you what to inspect next
-
-In the sample output, the first row is a VM public IP and the next rows are Azure-managed App
-Service hostnames. That is the right reading pattern here: direct public IPs first, then managed
-web hostnames that still deserve workload and network review.
-
 ## Why It Matters
 
 Visible endpoints often define where an attacker or operator starts.

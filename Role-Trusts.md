@@ -23,6 +23,14 @@ For deeper correlation:
 azurefox role-trusts --output json
 ```
 
+## Example Table Output
+
+| trust | source | target | confidence | operator signal | next review |
+| --- | --- | --- | --- | --- | --- |
+| `federated-credential` | `build-app` | `build-sp` | `confirmed` | Trust expansion visible; privilege confirmation next. | Check `permissions` for Azure control on `build-sp`. |
+| `service-principal-owner` | `automation-runner` | `build-sp` | `confirmed` | Indirect control visible; ownership review next. | Review ownership around `build-sp`, then confirm Azure control in `permissions`. |
+| `app-owner` | `ci-admin@lab.local` | `build-app` | `confirmed` | Indirect control visible; ownership review next. | Review ownership around `build-app`. |
+
 ## When To Use It
 
 - when a principal looks important but raw RBAC does not explain why

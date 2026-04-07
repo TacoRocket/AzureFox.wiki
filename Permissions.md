@@ -43,19 +43,6 @@ azurefox permissions --output json
 - principals with multiple strong assignments
 - the current identity if it is also highly privileged
 
-## What The Table Usually Shows
-
-The table is built to answer the triage question in one row:
-
-- `principal` and `type` tell you who the row is about
-- `high-impact roles` and `scopes` tell you how strong and how broad the visible control is
-- `operator signal` tells you why the row matters now
-- `next review` tells you which command should validate or deepen the finding
-
-In the sample output, the highest-signal row is a service principal with `Owner` and a direct
-`Check privesc` follow-on. That is the intended reading pattern: identify the strongest principal,
-read the operator signal, then pivot immediately.
-
 ## Why It Matters
 
 In most environments, only a small number of principals can significantly change the control story.

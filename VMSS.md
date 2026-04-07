@@ -24,6 +24,13 @@ For saved structured output:
 azurefox vmss --output json
 ```
 
+## Example Table Output
+
+| scale set | location | sku / capacity | orchestration | identity | frontend |
+| --- | --- | --- | --- | --- | --- |
+| `vmss-edge-01` | `eastus` | `Standard_D4s_v5; instances=6; zones=2` | `Uniform; upgrade=Rolling` | `SystemAssigned; ids=1` | `public-ip=1; nat-pools=1; lb-backends=1` |
+| `vmss-batch-01` | `centralus` | `Standard_D2s_v5; instances=2` | `Flexible; upgrade=Manual` | `-` | `-` |
+
 ## When To Use It
 
 - when one scale set may represent a broader application tier or reusable compute foothold

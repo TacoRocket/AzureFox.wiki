@@ -23,6 +23,12 @@ For saved structured output:
 azurefox vms --output json
 ```
 
+## Example Table Output
+
+| asset | type | public ips | private ips | identities |
+| --- | --- | --- | --- | --- |
+| `vm-web-01` | `vm` | `52.160.10.20` | `10.0.1.4` | `/subscriptions/.../providers/Microsoft.ManagedIdentity/...` |
+
 ## When To Use It
 
 - when virtual machines are likely to be the clearest place where cloud control meets host risk

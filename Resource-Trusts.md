@@ -24,6 +24,14 @@ For saved structured output:
 azurefox resource-trusts --output json
 ```
 
+## Example Table Output
+
+| resource | type | trust | target | exposure |
+| --- | --- | --- | --- | --- |
+| `kvlabopen01` | `KeyVault` | `public-network` | `public-network` | `high` |
+| `stlabpub01` | `StorageAccount` | `anonymous-blob-access` | `public-network` | `high` |
+| `kvlabdeny01` | `KeyVault` | `public-network` | `public-network` | `medium` |
+
 ## When To Use It
 
 - when you need to compare trust posture across more than one resource family

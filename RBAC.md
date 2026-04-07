@@ -24,6 +24,13 @@ For deeper review or correlation:
 azurefox rbac --output json
 ```
 
+## Example Table Output
+
+| id | scope id | principal type | role name |
+| --- | --- | --- | --- |
+| `ra-1` | `/subscriptions/...2222` | `ServicePrincipal` | `Owner` |
+| `ra-2` | `/subscriptions/...2222` | `User` | `Reader` |
+
 ## When To Use It
 
 - after [Permissions](Permissions) identifies a principal worth verifying

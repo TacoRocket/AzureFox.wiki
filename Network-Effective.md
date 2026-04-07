@@ -24,6 +24,12 @@ For saved structured output:
 azurefox network-effective --output json
 ```
 
+## Example Table Output
+
+| asset | endpoint | priority | internet ports | narrower ports |
+| --- | --- | --- | --- | --- |
+| `vm-web-01` | `52.160.10.20` | `high` | `TCP/22` | `TCP/443, TCP/8080` |
+
 ## When To Use It
 
 - when you want the combined network picture instead of manual stitching

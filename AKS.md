@@ -25,6 +25,12 @@ For saved structured output:
 azurefox aks --output json
 ```
 
+## Example Table Output
+
+| cluster | version | endpoint | identity | auth | network |
+| --- | --- | --- | --- | --- | --- |
+| `aks-public-legacy` | `k8s=1.27.9; pools=1; tier=Free` | `private-api=no; fqdn` | `ServicePrincipal; client-id=yes; workload-id=no` | `aad=no; azure-rbac=no; local-accounts=enabled; oidc=no` | `plugin=kubenet; outbound=loadBalancer; webapp-routing=no` |
+
 ## When To Use It
 
 - when AKS may be acting as both infrastructure and application platform

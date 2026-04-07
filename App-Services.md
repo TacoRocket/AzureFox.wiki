@@ -24,6 +24,13 @@ For saved structured output:
 azurefox app-services --output json
 ```
 
+## Example Table Output
+
+| app service | hostname | runtime | identity | exposure | posture |
+| --- | --- | --- | --- | --- | --- |
+| `app-empty-mi` | `app-empty-mi.azurewebsites.net` | `DOTNETCORE|8.0` | `SystemAssigned` | `hostname; public=Enabled` | `https=no; tls=1.0; ftps=AllAllowed` |
+| `app-public-api` | `app-public-api.azurewebsites.net` | `NODE|20-lts` | `SystemAssigned` | `hostname; public=Enabled` | `https=yes; tls=1.2; ftps=Disabled; client-cert=yes` |
+
 ## When To Use It
 
 - when App Service hosts customer-facing apps, internal portals, or automation surfaces

@@ -50,23 +50,6 @@ azurefox chains credential-path --output json
 - the top rows first, because they should already look like the clearest, highest-consequence
   credential paths
 
-## What The Table Usually Shows
-
-The table is designed to feel like a fast answer, not a loose clue dump:
-
-- `priority` shows which path should rise first
-- `asset` and `setting` tell you where the credential clue came from
-- `target` and `target resolution` tell you what AzureFox believes the clue points toward and how
-  strong that link is
-- `visible targets` shows the named resource or narrowed candidate set
-- `next review` tells you what to inspect next
-- `note` explains the confidence boundary in plain language
-
-In the sample output, the top row is a `high` path from `func-orders` to a Key Vault target with
-`named match`, a visible vault name, and a direct `Check vault access path` follow-on. That is the
-ideal reading pattern for this family: strongest path first, likely target visible, next review
-obvious.
-
 ## Why It Matters
 
 AzureFox is an attack-path-oriented tool, and credential issues are some of the fastest ways one

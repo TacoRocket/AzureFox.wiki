@@ -23,6 +23,13 @@ For saved structured output:
 azurefox privesc --output json
 ```
 
+## Example Table Output
+
+| severity | principal | path | asset | current |
+| --- | --- | --- | --- | --- |
+| `high` | `azurefox-lab-sp` | `direct-role-abuse` | `-` | `yes` |
+| `high` | `ua-app` | `public-identity-pivot` | `vm-web-01` | `no` |
+
 ## When To Use It
 
 - after [Permissions](Permissions) shows strong principals
