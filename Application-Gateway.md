@@ -24,6 +24,14 @@ For saved structured output:
 azurefox application-gateway --output json
 ```
 
+## Example Table Output
+
+```text
+gateway            exposure                        routing                                  backends           waf       why it matters
+agw-shared-edge-01 public=1 (20.30.40.50)          listeners=4; rules=4; path-maps=1       pools=3; targets=5 disabled  shared public front door with broad backend reach and weak edge protection
+agw-customer-edge-02 public=1 (20.30.40.60); ...   listeners=3; rules=3; path-maps=1       pools=2; targets=4 policy    public shared edge with WAF policy attached in Detection mode
+```
+
 ## When To Use It
 
 - when Application Gateway may be the shared front door for multiple workloads

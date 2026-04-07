@@ -26,6 +26,16 @@ For saved structured output:
 AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output json
 ```
 
+## Example Table Output
+
+```text
+project       pipeline         repo                triggers                     azure access                     secret support             target clues             next review
+prod-platform deploy-aks-prod  platform-api@...    continuousIntegration; auto  conn=prod-subscription;         groups=prod-release-...   AKS/Kubernetes;          Check aks ...; review
+                                                                               auth=ServicePrincipal; azurerm  secrets=8; kv=kv-prod... deployment connection... permissions, role-trusts, keyvault
+platform-infra plan-infra-prod infra-live@...      schedule; auto-triggered     conn=infra-subscription;        groups=platform-kv;       ARM/Bicep/Terraform      Check arm-deployments ...
+                                                                               auth=ManagedServiceIdentity     kv=kv-platform-...        deployment connection...
+```
+
 ## When To Use It
 
 - when the interesting path is a deployment pipeline, not just the resulting Azure resource

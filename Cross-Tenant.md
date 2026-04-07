@@ -24,6 +24,15 @@ For saved structured output:
 azurefox cross-tenant --output json
 ```
 
+## Example Table Output
+
+```text
+signal               type        tenant         scope                 posture                                       attack path            why it matters
+Contoso baseline ops lighthouse  Contoso Corp. subscription::<id>    priority=high; strongest=Owner; eligible=1   control via lighthouse managed by Contoso Corp.; strongest role Owner
+external-ci-bridge   external-sp <external-id> tenant                priority=high; roles=Owner; assignments=2    pivot via external-sp  externally owned service principal with high-impact Azure roles
+Authorization Policy policy      <home-tenant> tenant                priority=high; guest-invites=everyone; ...   entry via policy       broad guest/app registration posture may widen entry
+```
+
 ## When To Use It
 
 - when the environment may not be governed only by its home tenant
