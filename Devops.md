@@ -28,13 +28,10 @@ AZUREFOX_DEVOPS_ORG=<org-name> azurefox devops --output json
 
 ## Example Table Output
 
-```text
-project       pipeline         repo                triggers                     azure access                     secret support             target clues             next review
-prod-platform deploy-aks-prod  platform-api@...    continuousIntegration; auto  conn=prod-subscription;         groups=prod-release-...   AKS/Kubernetes;          Check aks ...; review
-                                                                               auth=ServicePrincipal; azurerm  secrets=8; kv=kv-prod... deployment connection... permissions, role-trusts, keyvault
-platform-infra plan-infra-prod infra-live@...      schedule; auto-triggered     conn=infra-subscription;        groups=platform-kv;       ARM/Bicep/Terraform      Check arm-deployments ...
-                                                                               auth=ManagedServiceIdentity     kv=kv-platform-...        deployment connection...
-```
+| project | pipeline | repo | triggers | azure access | secret support | target clues | next review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `prod-platform` | `deploy-aks-prod` | `platform-api@...` | `continuousIntegration; auto-triggered` | `conn=prod-subscription; auth=ServicePrincipal; type=azurerm` | `groups=prod-release-...; secrets=8; kv=kv-prod-...` | `AKS/Kubernetes; deployment connection` | Check `aks`, then review `permissions`, `role-trusts`, and `keyvault`. |
+| `platform-infra` | `plan-infra-prod` | `infra-live@...` | `schedule; auto-triggered` | `conn=infra-subscription; auth=ManagedServiceIdentity; type=azurerm` | `groups=platform-kv; kv=kv-platform-...` | `ARM/Bicep/Terraform deployment connection` | Check `arm-deployments`, then review `permissions`, `role-trusts`, and `keyvault`. |
 
 ## When To Use It
 

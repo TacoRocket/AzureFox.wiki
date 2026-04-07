@@ -31,10 +31,9 @@ azurefox chains credential-path --output json
 
 Current `chains` output is the `credential-path` family, so a typical row looks like:
 
-```text
-priority asset          setting         target   target resolution   visible targets   next review                  note
-high     func-orders    PAYMENT_API_KEY keyvault named match         kvlabopen01       Check vault access path ...  Named target matched visible inventory.
-```
+| priority | asset | setting | target | target resolution | visible targets | next review | note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `high` | `func-orders` | `PAYMENT_API_KEY` | `keyvault` | `named match` | `kvlabopen01` | Check vault access path and referenced secret use. | Named target matched visible inventory. |
 
 That is the intended experience: one joined row that shows the source clue, likely target,
 confidence level, and the next review step in one place.

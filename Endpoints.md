@@ -26,12 +26,11 @@ azurefox endpoints --output json
 
 ## Example Table Output
 
-```text
-endpoint                         asset          kind       family               ingress                        why it matters
-52.160.10.20                     vm-web-01      VM         public-ip            direct-vm-ip                   VM exposes a public IP; review NIC and NSG context next
-app-empty-mi.azurewebsites.net   app-empty-mi   AppService managed-web-hostname azurewebsites-default-hostname Azure-managed hostname published by App Service
-app-public-api.azurewebsites.net app-public-api AppService managed-web-hostname azurewebsites-default-hostname Azure-managed hostname published by App Service
-```
+| endpoint | asset | kind | family | ingress | why it matters |
+| --- | --- | --- | --- | --- | --- |
+| `52.160.10.20` | `vm-web-01` | `VM` | `public-ip` | `direct-vm-ip` | VM exposes a public IP; review NIC and NSG context next. |
+| `app-empty-mi.azurewebsites.net` | `app-empty-mi` | `AppService` | `managed-web-hostname` | `azurewebsites-default-hostname` | Azure-managed hostname published by App Service. |
+| `app-public-api.azurewebsites.net` | `app-public-api` | `AppService` | `managed-web-hostname` | `azurewebsites-default-hostname` | Azure-managed hostname published by App Service. |
 
 ## When To Use It
 

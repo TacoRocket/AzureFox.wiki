@@ -25,11 +25,10 @@ azurefox permissions --output json
 
 ## Example Table Output
 
-```text
-principal          type              high-impact roles  scopes  operator signal                           next review
-azurefox-lab-sp    ServicePrincipal  Owner              1       Direct control visible; current foothold. Check privesc for the direct abuse or escalation path behind this current identity.
-operator@lab.local User                                 1       Direct control not confirmed.             Check rbac for the exact assignment evidence behind this lower-signal row.
-```
+| principal | type | high-impact roles | scopes | operator signal | next review |
+| --- | --- | --- | --- | --- | --- |
+| `azurefox-lab-sp` | `ServicePrincipal` | `Owner` | `1` | Direct control visible; current foothold. | Check `privesc` for the direct abuse or escalation path. |
+| `operator@lab.local` | `User` |  | `1` | Direct control not confirmed. | Check `rbac` for the exact assignment evidence. |
 
 ## When To Use It
 

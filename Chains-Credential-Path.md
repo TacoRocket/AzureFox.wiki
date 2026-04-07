@@ -26,12 +26,11 @@ azurefox chains credential-path --output json
 
 ## Example Table Output
 
-```text
-priority asset          setting             target   target resolution   visible targets        next review                  note
-high     func-orders    PAYMENT_API_KEY     keyvault named match         kvlabopen01            Check vault access path ...  Named target matched visible inventory.
-medium   app-public-api DB_PASSWORD         database narrowed candidates sql-public-legacy      Confirm the database ...     Secret-shaped clue suggests a database path
-low      func-orders    AzureWebJobsStorage storage  narrowed candidates stlabpub01,stlabpriv01 Confirm the storage ...      Secret-shaped clue suggests a storage path
-```
+| priority | asset | setting | target | target resolution | visible targets | next review | note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `high` | `func-orders` | `PAYMENT_API_KEY` | `keyvault` | `named match` | `kvlabopen01` | Check vault access path and referenced secret use. | Named target matched visible inventory. |
+| `medium` | `app-public-api` | `DB_PASSWORD` | `database` | `narrowed candidates` | `sql-public-legacy` | Confirm the database target from app config or connection clues. | Secret-shaped clue suggests a database path. |
+| `low` | `func-orders` | `AzureWebJobsStorage` | `storage` | `narrowed candidates` | `stlabpub01`, `stlabpriv01` | Confirm the storage target from binding or connection clues. | Secret-shaped clue suggests a storage path. |
 
 ## When To Use It
 
