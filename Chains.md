@@ -15,43 +15,58 @@ shipped commands fit together.
 
 ## Run It
 
-The shipped family is intentionally narrow today: `credential-path`.
+Start with the family overview:
+
+```bash
+azurefox chains --output table
+```
+
+Then run one live family directly:
 
 ```bash
 azurefox chains credential-path --output table
+azurefox chains deployment-path --output table
+azurefox chains escalation-path --output table
 ```
 
 For saved structured output:
 
 ```bash
-azurefox chains credential-path --output json
+azurefox chains deployment-path --output json
 ```
 
-## Example Table Output
+## Family Overview
 
-Current `chains` output is the `credential-path` family, so a typical row looks like:
+The current live family set is:
 
-| priority | asset | setting | target | target resolution | visible targets | next review | note |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| `high` | `func-orders` | `PAYMENT_API_KEY` | `keyvault` | `named match` | `kvlabopen01` | Check vault access path and referenced secret use. | Named target matched visible inventory. |
+| family | state | summary | backing commands |
+| --- | --- | --- | --- |
+| `credential-path` | `implemented` | Follow credential clues from surfaced secret-bearing or token-bearing evidence toward the likely downstream service. | `env-vars`, `tokens-credentials`, `databases`, `storage`, `keyvault` |
+| `deployment-path` | `implemented` | Follow controllable deployment and automation paths toward the Azure footprint they are most likely to change next. | `devops`, `automation`, `permissions`, `rbac`, `role-trusts`, `arm-deployments`, `aks`, `functions`, `app-services` |
+| `escalation-path` | `implemented` | Follow the strongest current-foothold escalation stories toward the next defended identity or control step. | `privesc`, `permissions`, `role-trusts` |
+| `workload-identity-path` | `planned` | Follow workload-linked identities toward the permissions and trust relationships that make the next Azure control step plausible. | `managed-identities`, `permissions`, `role-trusts` |
 
-That is the intended experience: one joined row that shows the source clue, likely target,
-confidence level, and the next review step in one place.
+That is the intended experience: `chains` first shows you which path family is mature enough to
+use now, then each family turns several flat commands into one shorter, operator-facing answer.
 
 ## When To Use It
 
 - when several commands already hint at one path and you want AzureFox to assemble the first honest
   review set for you
-- when a credential-shaped clue is more important than any one flat command output
+- when the path question is more important than any one flat command output
 - when you need the next target story, confidence boundary, and follow-up step now
+- when you want to jump straight to credential follow-up, deployment follow-up, or defended
+  escalation follow-up without stitching the joins by hand
 
 ## What To Look For
 
-- exact named target matches
-- narrowed candidate targets when the dependency is not fully confirmed
-- `visibility blocked` rows that tell you where not to over-trust the grouped result
+- which family is `implemented` versus still only planned
+- which supporting commands each family draws from
+- the path question each family answers best: likely downstream service, Azure change path, or
+  defended escalation story
 - short next-review guidance that makes the right follow-up obvious
-- the top rows first, because the output is meant to be read as a priority queue
+- the top rows first once you enter a family, because the output is meant to be read as a priority
+  queue
 
 ## Why It Matters
 
@@ -107,6 +122,12 @@ cataloging every possible path with equal weight.
 
 - If you see `target resolution = named match` for a Key Vault-backed setting, go next to
   [Keyvault](Keyvault) because it shows the visible vault boundary behind that reference.
+- If you see a deployment source that already looks attacker-usable now, go next to
+  [Devops](Devops) or [Automation](Automation) because those pages explain the execution surface
+  and trusted-input story behind the row.
+- If you see a current foothold that already holds stronger Azure control, go next to
+  [Privesc](Privesc), [Permissions](Permissions), or [RBAC](RBAC) because they show the exact
+  escalation proof behind the grouped story.
 - If you see a credential-shaped database row, go next to [Databases](Databases) because it
   confirms the server inventory, endpoint naming, and visible database context behind the path
   clue.
@@ -115,22 +136,29 @@ cataloging every possible path with equal weight.
 
 ## Current Chain Families
 
-The current shipped family is:
+The current live families are:
 
 - [credential-path](Chains-Credential-Path)
+- [deployment-path](Chains-Deployment-Path)
+- [escalation-path](Chains-Escalation-Path)
 
-Future family directions already called out in the chaining notes are:
+The next planned family already called out in the chaining notes is:
 
-- `deployment-path`
 - `workload-identity-path`
 
-Those are useful expectations for where the category can grow, but this page should stay explicit
-that only `credential-path` is live today.
+That is useful orientation for where the category is going, but this page should stay explicit that
+only `credential-path`, `deployment-path`, and `escalation-path` are live today.
 
 ## What To Do Next
 
 - Start with the top rows first because they are meant to be your first attack-path queue.
-- Prefer exact named-target rows before narrowed candidates.
+- Prefer the family that matches your current question instead of reading every source command in
+  parallel.
+- Prefer exact named-target rows before narrowed candidates inside `credential-path`.
+- Prefer clearly attacker-usable source paths before softer deployment context inside
+  `deployment-path`.
+- Prefer explicit current-foothold transforms before trust-adjacent leads inside
+  `escalation-path`.
 - Treat `visibility blocked` as a stop sign, not a cue to guess.
 - Use `chains` to narrow the next review target, then validate it in the matching flat command or
   the specific chain-family page.

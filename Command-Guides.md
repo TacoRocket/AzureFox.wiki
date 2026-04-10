@@ -79,6 +79,8 @@ consequence, and the first high-value data and secret paths earliest.
 
 - [chains](Chains)
 - [chains credential-path](Chains-Credential-Path)
+- [chains deployment-path](Chains-Deployment-Path)
+- [chains escalation-path](Chains-Escalation-Path)
 
 ### Transitional Grouped Sweeps
 
@@ -141,6 +143,10 @@ Then pivot based on what you learn:
   command outputs separately
 - use [chains credential-path](Chains-Credential-Path) when the key problem is a visible
   credential clue and you need the shortest route to the likely downstream target
+- use [chains deployment-path](Chains-Deployment-Path) when the important question is whether a
+  deployment or automation surface can already change Azure now
+- use [chains escalation-path](Chains-Escalation-Path) when you need the shortest defended story
+  from the current foothold to stronger Azure control
 - use [All-Checks](All-Checks) when you still want a broad repeatable sweep and organized grouped
   artifacts
 
@@ -195,6 +201,8 @@ For orchestration follow-up:
 
 ```bash
 azurefox chains credential-path --output table
+azurefox chains deployment-path --output table
+azurefox chains escalation-path --output table
 azurefox all-checks --section identity --output table
 ```
 

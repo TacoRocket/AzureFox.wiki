@@ -97,6 +97,8 @@
 
 - [chains](Chains)
 - [chains credential-path](Chains-Credential-Path)
+- [chains deployment-path](Chains-Deployment-Path)
+- [chains escalation-path](Chains-Escalation-Path)
 
 **Grouped Sweeps**
 

@@ -32,7 +32,9 @@ Current command-guide coverage in the wiki:
   [Network-Ports](Network-Ports), [Nics](Nics)
 - Compute: [Workloads](Workloads), [App-Services](App-Services), [Functions](Functions),
   [AKS](AKS), [VMs](VMs), [VMSS](VMSS), [Snapshots-Disks](Snapshots-Disks)
-- Orchestration: [Chains](Chains), [chains credential-path](Chains-Credential-Path), [All-Checks](All-Checks)
+- Orchestration: [Chains](Chains), [chains credential-path](Chains-Credential-Path),
+  [chains deployment-path](Chains-Deployment-Path), [chains escalation-path](Chains-Escalation-Path),
+  [All-Checks](All-Checks)
 
 If you are new to AzureFox, start with [Command Guides](Command-Guides), then follow the reading
 order from `inventory` into identity, config, secrets, storage, resource, network, compute, and
@@ -107,6 +109,8 @@ sweep:
 
 ```bash
 azurefox chains credential-path --output table
+azurefox chains deployment-path --output table
+azurefox chains escalation-path --output table
 azurefox all-checks --section identity --output table
 ```
 
