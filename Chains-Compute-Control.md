@@ -94,6 +94,33 @@ not yet a strong `compute-control` row.
   [Tokens-Credentials](Tokens-Credentials) because that command owns the raw token-surface evidence
   behind the grouped story.
 
+## What `server-side execution` Means Here
+
+When this family says a row still depends on `server-side execution`, AzureFox is saying something
+very specific in plain terms:
+
+- the app is publicly reachable
+- the app can ask Azure for a token as its managed identity
+- but public reachability alone does not prove you can make the app do that on your behalf
+
+In this context, `server-side execution` means things like:
+
+- getting command or code execution inside the app container
+- abusing an RCE-class bug
+- exploiting a template or injection path that causes backend code to run
+- finding an app feature that lets you trigger internal token-fetching behavior from the server side
+
+It does not mean:
+
+- simply visiting the public URL
+- having a browser-side issue only
+- AzureFox proving exploitation happened
+
+That distinction matters because `compute-control` is a recon and path-prioritization family. It
+can show that a publicly reachable workload plus managed identity would be a meaningful pivot if
+the workload is executable on the server side, but it does not collapse that into proof that the
+operator or attacker already has that execution path.
+
 ## What Counts As A Real Compute-Control Row
 
 This family should stay strict about what makes a row worthy of grouped compute space:
